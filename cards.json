@@ -1,6 +1,474 @@
 {
  "cards": [
   {
+   "id": "d6e58ee691",
+   "ru": "Я был слеп и прозрел",
+   "tr": "I was blind but now I see",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "8871ffb104",
+   "ru": "Вы прошли тест?",
+   "tr": "Did you pass the test?",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "02f4fe9133",
+   "ru": "На каких языках ты говоришь?",
+   "tr": "What languages do you speak?",
+   "note": "Zoya · 2026-11-23 · correction : pas « ты говоришь какие языки »",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "3a66a6bf99",
+   "ru": "превратиться",
+   "tr": "to turn into",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "45f9a599f1",
+   "ru": "Это очень мило",
+   "tr": "It's very cute",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "4d5f4f365e",
+   "ru": "столкнуться с бывшей",
+   "tr": "to bump into an ex",
+   "note": "Zoya · 2026-11-23 · ≠ врезаться (en voiture)",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "e204fcd888",
+   "ru": "Их было пять",
+   "tr": "There were five of them",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "577f772f0b",
+   "ru": "лысина",
+   "tr": "bald spot",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "74b08bc003",
+   "ru": "друг друга",
+   "tr": "each other",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "146f183c7b",
+   "ru": "бесконечно",
+   "tr": "endlessly",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "e8fc00a389",
+   "ru": "неровно",
+   "tr": "unevenly",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "a0d5ad2b5d",
+   "ru": "Мне было 13 лет",
+   "tr": "I was 13",
+   "note": "Zoya · 2026-11-23 · Ей было 13 лет",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "cbec3db985",
+   "ru": "длинные волосы",
+   "tr": "long hair",
+   "note": "Zoya · 2026-11-23 · correction : pas « высокие »",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "f4ca1d142a",
+   "ru": "семейная группа",
+   "tr": "family group chat",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "787e8f4ca3",
+   "ru": "духовный сын",
+   "tr": "spiritual son",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "ef7d8fc5f7",
+   "ru": "Я не давил на него",
+   "tr": "I didn't put pressure on him",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "f2e2b7663e",
+   "ru": "отношение к работе",
+   "tr": "attitude towards work",
+   "note": "Zoya · 2026-11-23 · отношение / подход к + datif",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "bdb9c0d05e",
+   "ru": "надежда на него",
+   "tr": "hope in him",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "372c228732",
+   "ru": "вернуть деньги",
+   "tr": "to refund",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "c9c4341ec4",
+   "ru": "христианские ценности",
+   "tr": "Christian values",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "04b0fbb3ed",
+   "ru": "встречать кого / встречаться с кем",
+   "tr": "to meet someone / to meet with someone",
+   "note": "Zoya · 2026-11-23 · -ся → с + instrumental ; sans -ся → accusatif",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "f2dd94b6ff",
+   "ru": "изменять жене",
+   "tr": "to cheat on one's wife",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "25317c4ea9",
+   "ru": "игровое поле",
+   "tr": "game board",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "25a77d2fe8",
+   "ru": "кубики",
+   "tr": "dice",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "a73a3c28d2",
+   "ru": "настольная игра",
+   "tr": "board game",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "8ef1ac0194",
+   "ru": "вернуться на первую клетку",
+   "tr": "to go back to square one",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "28e87bba3f",
+   "ru": "два пути",
+   "tr": "two ways",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "e72f326937",
+   "ru": "владелец бизнеса",
+   "tr": "business owner",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "73528e9743",
+   "ru": "следовать сценарию",
+   "tr": "to follow a script",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "117053ebbc",
+   "ru": "Он меня ударил лбом",
+   "tr": "He headbutted me",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "83c450f92f",
+   "ru": "укладывать спать",
+   "tr": "to put to bed",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "1de5a136c9",
+   "ru": "обращать внимание на",
+   "tr": "to pay attention to",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "ac431d3d6c",
+   "ru": "бегать за девочками",
+   "tr": "to chase girls",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "ec7d74fa18",
+   "ru": "Им становится неловко",
+   "tr": "They start to feel awkward",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "05a865f071",
+   "ru": "видеокассета",
+   "tr": "video cassette",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "f096cdc381",
+   "ru": "Они ходили в театр",
+   "tr": "They went to the theatre",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "b5c0ab9a83",
+   "ru": "слушать меня",
+   "tr": "to listen to me",
+   "note": "Zoya · 2026-11-23 · sans « на »",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "e2c09aa1c3",
+   "ru": "полумакедонка",
+   "tr": "half-Macedonian woman",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "5bd5f794c0",
+   "ru": "в течение ужина",
+   "tr": "during dinner",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "a789b3e5e0",
+   "ru": "Кесарю кесарево",
+   "tr": "Render unto Caesar",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "fb1cf0569a",
+   "ru": "бесконечный долг перед кем",
+   "tr": "endless debt to someone",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "96735ee318",
+   "ru": "Она нереальная",
+   "tr": "She's unreal",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "b368c947c9",
+   "ru": "успокоиться",
+   "tr": "to calm down",
+   "note": "Zoya · 2026-11-23 · расслабиться = to relax",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "fa7daa191f",
+   "ru": "Всё разворачивается слишком быстро",
+   "tr": "Everything is moving too fast",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "f4ba547060",
+   "ru": "Сосредоточится он или нет",
+   "tr": "Whether he'll focus or not",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "3e04dc3ef4",
+   "ru": "внести законопроект",
+   "tr": "to introduce a bill",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "ea163a0b93",
+   "ru": "расходы на еду",
+   "tr": "food expenses",
+   "note": "Zoya · 2026-11-23 · на + accusatif",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "00fb8d66e5",
+   "ru": "меры по защите",
+   "tr": "protective measures",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "1499b6fbbf",
+   "ru": "социальная защита населения",
+   "tr": "social security",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "d8ceef8156",
+   "ru": "поправка в закон",
+   "tr": "amendment to the law",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "34f7ab34cf",
+   "ru": "Госдума",
+   "tr": "State Duma",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
+   "id": "4e830c4bbd",
+   "ru": "переместить занятие",
+   "tr": "to move a lesson",
+   "note": "Zoya · 2026-11-23",
+   "tags": [
+    "cours-2026-11-23-zoya"
+   ]
+  },
+  {
    "id": "da67989c52",
    "ru": "Мой кот умер",
    "tr": "My cat died",
