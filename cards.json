@@ -1,6 +1,492 @@
 {
  "cards": [
   {
+   "id": "0867df0be3",
+   "ru": "Сегодня серо",
+   "tr": "It's grey today",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "1e77fdf49d",
+   "ru": "Снег стал мокрый",
+   "tr": "The snow turned wet",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "9fc6b90c0b",
+   "ru": "снеговик",
+   "tr": "snowman",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "b37be8ddea",
+   "ru": "плюшевый медведь",
+   "tr": "teddy bear",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "aab4c219fe",
+   "ru": "санки",
+   "tr": "sled",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "c4a2c75e52",
+   "ru": "кататься на санках с горки",
+   "tr": "to go sledging",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "e1373d8b90",
+   "ru": "очень грубое слово",
+   "tr": "very rude word",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "650c71ac47",
+   "ru": "русский мат",
+   "tr": "Russian swearing",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "55746af078",
+   "ru": "Он меня наебал",
+   "tr": "He screwed me over",
+   "note": "Zoya · 2026-11-24 · vulgaire = он меня обманул",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "c7bfdf5465",
+   "ru": "Это пиздец",
+   "tr": "It's a disaster",
+   "note": "Zoya · 2026-11-24 · vulgaire ; пиздатый = génial",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "ab6e9cde21",
+   "ru": "Он ебанутый",
+   "tr": "He's nuts",
+   "note": "Zoya · 2026-11-24 · vulgaire = сумасшедший",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "bac330fdc7",
+   "ru": "стартовый пакет",
+   "tr": "starter pack",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "1296ed021d",
+   "ru": "на соревнованиях",
+   "tr": "at competitions",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "63003be8d9",
+   "ru": "Ты больше не наслаждаешься игрой",
+   "tr": "You no longer enjoy playing",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "cebb5ca399",
+   "ru": "скрипка",
+   "tr": "violin",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "8684ac3cdc",
+   "ru": "чехол",
+   "tr": "case (for an instrument, a phone)",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "0e8aa4ffec",
+   "ru": "заторможенный",
+   "tr": "slow, sluggish",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "3766286ae2",
+   "ru": "одним из лучших",
+   "tr": "one of the best",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "cbe945c8d2",
+   "ru": "между мной и целью",
+   "tr": "between me and the goal",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "6c7dfefb6d",
+   "ru": "войти в клуб 1%",
+   "tr": "to join the 1% club",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "dfff7843f3",
+   "ru": "перед экраном",
+   "tr": "in front of the screen",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "0ecd4e3615",
+   "ru": "Ева съела яблоко",
+   "tr": "Eve ate the apple",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "2d4e79d34d",
+   "ru": "нарушить запрет",
+   "tr": "to break a prohibition",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "dd8d6bbe24",
+   "ru": "на 3 часа позже",
+   "tr": "3 hours later",
+   "note": "Zoya · 2026-11-24 · correction : pas « 3 часа позднее »",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "31b7d3af22",
+   "ru": "Ты ни с кем не встречаешься",
+   "tr": "You don't meet anyone",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "d1aa0d4163",
+   "ru": "Возвращаясь к сказанному",
+   "tr": "Back to my point",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "5a45ccd510",
+   "ru": "два произведения",
+   "tr": "two pieces (of music)",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "f59da6da55",
+   "ru": "«Ходячий замок» Хоула",
+   "tr": "Howl's Moving Castle",
+   "note": "Zoya · 2026-11-24 · correction : pas « Летающий замок »",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "fc6e054a3d",
+   "ru": "музыкальные способности",
+   "tr": "musical talent",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "9979003dc2",
+   "ru": "мышечная память",
+   "tr": "muscle memory",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "6ca5e5d969",
+   "ru": "Я бы не заметил за миллион лет",
+   "tr": "I'd never have noticed in a million years",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "7ed5ea60ac",
+   "ru": "со скоростью света",
+   "tr": "at the speed of light",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "7d5fbc8d5d",
+   "ru": "Она мной недовольна",
+   "tr": "She's not happy with me",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "337fc4debd",
+   "ru": "золотой прииск",
+   "tr": "gold mine",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "756dca649c",
+   "ru": "по экономике",
+   "tr": "in economics (subject)",
+   "note": "Zoya · 2026-11-24 · correction : pas « для экономики »",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "6d55dfbbb4",
+   "ru": "Мне повезло",
+   "tr": "I got lucky",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "1d8f28e705",
+   "ru": "учиться водить мотоцикл",
+   "tr": "to learn to ride a motorbike",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "39dfcf40e9",
+   "ru": "зеркала",
+   "tr": "mirrors",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "94633d5da0",
+   "ru": "поворотник",
+   "tr": "turn signal",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "543b4aac05",
+   "ru": "Мы остались такими же",
+   "tr": "We stayed the same",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "1507881d42",
+   "ru": "положа руку на сердце",
+   "tr": "hand on heart",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "7322507175",
+   "ru": "жидкости в машине",
+   "tr": "car fluids",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "a1042199ba",
+   "ru": "фото обуви",
+   "tr": "photo of the shoes",
+   "note": "Zoya · 2026-11-24 · génitif",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "20e8781006",
+   "ru": "мотор машины",
+   "tr": "car engine",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "c990ef1470",
+   "ru": "инфляция понизилась",
+   "tr": "inflation went down",
+   "note": "Zoya · 2026-11-24 · понизить / повысить = abstrait ; опустить = physique",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "09c783c24c",
+   "ru": "опустить руки",
+   "tr": "to lower one's arms; to give up",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "7381c76384",
+   "ru": "поменять на доллары",
+   "tr": "to change into dollars",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "558d83c300",
+   "ru": "пропагандистский",
+   "tr": "propagandist",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "bf7c3ae5b8",
+   "ru": "относительно соответствующего периода прошлого года",
+   "tr": "compared to the same period last year",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "2bc9d892aa",
+   "ru": "на 2,2% меньше, чем в 2006 году",
+   "tr": "2.2% less than in 2006",
+   "note": "Zoya · 2026-11-24 · pas « 2,2 пункта »",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "d0a855b3e2",
+   "ru": "наблюдается положительная динамика",
+   "tr": "a positive trend is observed",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "2a139f9e68",
+   "ru": "снижение уровня заработной платы",
+   "tr": "drop in wage levels",
+   "note": "Zoya · 2026-11-24 · chaîne de génitifs",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "1557078309",
+   "ru": "за 10 лет",
+   "tr": "over 10 years",
+   "note": "Zoya · 2026-11-24",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
+   "id": "09a1060761",
+   "ru": "по законодательству РФ",
+   "tr": "under Russian law",
+   "note": "Zoya · 2026-11-24 · вводная конструкция",
+   "tags": [
+    "cours-2026-11-24-zoya"
+   ]
+  },
+  {
    "id": "d6e58ee691",
    "ru": "Я был слеп и прозрел",
    "tr": "I was blind but now I see",
