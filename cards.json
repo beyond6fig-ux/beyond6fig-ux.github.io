@@ -1,6 +1,483 @@
 {
  "cards": [
   {
+   "id": "880fd7dd34",
+   "ru": "У тебя тоже всё хорошо, как ни странно",
+   "tr": "You're doing fine too, strangely enough",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "a99e810637",
+   "ru": "зайти в настройки",
+   "tr": "to go into settings",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "29e16318b3",
+   "ru": "Я чувствовал себя разбитым",
+   "tr": "I felt wrecked",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "9c2f6706e7",
+   "ru": "как будто я не спал",
+   "tr": "as if I hadn't slept",
+   "note": "Zoya · 2026-11-26 · correction : pas « как ли я не спал »",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "b80781c6aa",
+   "ru": "Я работаю 50 минут, потом отдыхаю",
+   "tr": "I work for 50 minutes, then I rest",
+   "note": "Zoya · 2026-11-26 · pas « сессия работы »",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "8b3bce6bcf",
+   "ru": "в течение перерыва",
+   "tr": "during the break",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "6733c7ff6e",
+   "ru": "финальный босс",
+   "tr": "final boss",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "cd5ee1f0eb",
+   "ru": "смотреть в стену",
+   "tr": "to stare at the wall",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "5e5e3254cc",
+   "ru": "Если бы мне нужно было угадать",
+   "tr": "If I had to guess",
+   "note": "Zoya · 2026-11-26 · correction : pas « угадаться »",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "b208de56a2",
+   "ru": "режиссёр",
+   "tr": "(film) director",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "536a4b91f5",
+   "ru": "арт-хаус",
+   "tr": "arthouse (cinema)",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "59ffc34a6d",
+   "ru": "массовый продукт",
+   "tr": "mass-market product",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "ad6653c529",
+   "ru": "гора мышц",
+   "tr": "mountain of muscle",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "3222a45d14",
+   "ru": "в прошлом фильме",
+   "tr": "in the previous film",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "0823f0837e",
+   "ru": "Фильм выйдет в 2028 году",
+   "tr": "The film comes out in 2028",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "d263d38317",
+   "ru": "Снег растаял",
+   "tr": "The snow melted",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "ce09b96e91",
+   "ru": "На улице скользко",
+   "tr": "It's slippery outside",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "7d174a0366",
+   "ru": "Улицы покрыты льдом",
+   "tr": "The streets are covered in ice",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "9d037e7a4a",
+   "ru": "Не могу дождаться",
+   "tr": "I can't wait",
+   "note": "Zoya · 2026-11-26 · correction : pas « не могу ждать »",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "8dfc90c8e4",
+   "ru": "Я завидую Майклу",
+   "tr": "I'm jealous of Michael",
+   "note": "Zoya · 2026-11-26 · завидовать + datif",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "f9be9967ae",
+   "ru": "Он поедет в Альпы",
+   "tr": "He'll go to the Alps",
+   "note": "Zoya · 2026-11-26 · куда → accusatif",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "4bf70dda75",
+   "ru": "на Рождество",
+   "tr": "at Christmas",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "24231cab1c",
+   "ru": "Я останусь в Польше",
+   "tr": "I'll stay in Poland",
+   "note": "Zoya · 2026-11-26 · correction : pas « остановишься »",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "4e17254da1",
+   "ru": "очереди на границе",
+   "tr": "queues at the border",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "f4f1fc1c7c",
+   "ru": "каждые 10 лет",
+   "tr": "every 10 years",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "fef658ff30",
+   "ru": "плотник",
+   "tr": "carpenter",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "1916fd3c08",
+   "ru": "Он женится",
+   "tr": "He's getting married",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "0172e7eeea",
+   "ru": "триатлон",
+   "tr": "triathlon",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "5c2f8a90e1",
+   "ru": "закупщик",
+   "tr": "buyer (purchasing)",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "c7221a6b92",
+   "ru": "делать паузу в отношениях",
+   "tr": "to take a break in the relationship",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "6cf368c772",
+   "ru": "за 8 лет",
+   "tr": "over 8 years",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "d7251e775c",
+   "ru": "Они ненавидели друг друга",
+   "tr": "They hated each other",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "9ad1f65772",
+   "ru": "на созвоне",
+   "tr": "on the call",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "06afb2f405",
+   "ru": "Мы поддержим это",
+   "tr": "We'll support it",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "4e419b6560",
+   "ru": "групповой звонок",
+   "tr": "group call",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "a7b46489f3",
+   "ru": "соревнуются",
+   "tr": "they compete",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "bf12fbfaa4",
+   "ru": "максимальное количество активностей",
+   "tr": "maximum number of activities",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "06cc9e1721",
+   "ru": "тротуар",
+   "tr": "pavement, sidewalk",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "7038095203",
+   "ru": "Им было 14 лет",
+   "tr": "They were 14",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "7297f6f84f",
+   "ru": "провалиться под землю",
+   "tr": "to wish the ground would swallow you",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "d5a1676cad",
+   "ru": "ударить по лицу",
+   "tr": "to punch in the face",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "bc847165b4",
+   "ru": "добить",
+   "tr": "to finish off",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "36acfae27f",
+   "ru": "испытать это",
+   "tr": "to experience it",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "a9de369486",
+   "ru": "Никогда не скучно",
+   "tr": "Never boring",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "9b0edeb371",
+   "ru": "по словам друга",
+   "tr": "according to a friend",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "76b2535072",
+   "ru": "по мнению режиссёра",
+   "tr": "in the director's opinion",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "806a2b4997",
+   "ru": "как свидетельствует диаграмма",
+   "tr": "as the chart shows",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "5e03b6804a",
+   "ru": "бюджет сводится с профицитом",
+   "tr": "the budget runs a surplus",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "2fe55237a8",
+   "ru": "как известно",
+   "tr": "as is well known",
+   "note": "Zoya · 2026-11-26 · peut servir à manipuler",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "69b078f5b7",
+   "ru": "реферат",
+   "tr": "summary essay, report",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "9d6d54db9a",
+   "ru": "нежелательное событие",
+   "tr": "undesirable event",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "908585704e",
+   "ru": "падение цен на нефть",
+   "tr": "fall in oil prices",
+   "note": "Zoya · 2026-11-26",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
+   "id": "f7c926cd40",
+   "ru": "Дума",
+   "tr": "Duma",
+   "note": "Zoya · 2026-11-26 · de « думать »",
+   "tags": [
+    "cours-2026-11-26-zoya"
+   ]
+  },
+  {
    "id": "0867df0be3",
    "ru": "Сегодня серо",
    "tr": "It's grey today",
