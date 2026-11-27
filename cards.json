@@ -1,6 +1,411 @@
 {
  "cards": [
   {
+   "id": "b1ecf5fc32",
+   "ru": "У меня болит плечо",
+   "tr": "My shoulder hurts",
+   "note": "Daria · 2026-11-27 · correction : pas « плечо больное »",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "477246a145",
+   "ru": "Я чувствую, что моё тело сломано",
+   "tr": "I feel like my body is broken",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "c96cdf391f",
+   "ru": "Тебе нужен отпуск",
+   "tr": "You need a holiday",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "30d10d4273",
+   "ru": "с понедельника до пятницы",
+   "tr": "from Monday to Friday",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "6171dfd74e",
+   "ru": "Ты платишь за это",
+   "tr": "You pay for it",
+   "note": "Daria · 2026-11-27 · платить за + accusatif",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "fdfea2037e",
+   "ru": "чума и холера",
+   "tr": "plague and cholera",
+   "note": "Daria · 2026-11-27 · expression française, pas utilisée en russe",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "9b209e385c",
+   "ru": "глубинные проблемы",
+   "tr": "deep-seated problems",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "0fb89afa53",
+   "ru": "Его жизнь пустая",
+   "tr": "His life is empty",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "a71ae7b0c5",
+   "ru": "глубже, чем он думает",
+   "tr": "deeper than he thinks",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "e472505a83",
+   "ru": "на вечеринку",
+   "tr": "to a party",
+   "note": "Daria · 2026-11-27 · correction : pas « на праздники »",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "dac445baa1",
+   "ru": "комментатор",
+   "tr": "commentator",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "dbbf8cbebc",
+   "ru": "Он не верил, что я серьёзно",
+   "tr": "He didn't believe I was serious",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "59b6495fa2",
+   "ru": "Когда люди звонят, это очень страшно",
+   "tr": "It's scary when people call",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "1baf009735",
+   "ru": "Она была впечатлена твоим русским",
+   "tr": "She was impressed by your Russian",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "e9b3b4f47a",
+   "ru": "начинающие с нуля",
+   "tr": "complete beginners",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "d743614447",
+   "ru": "нестабильная",
+   "tr": "unstable",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "6985589dbe",
+   "ru": "профессиональная и любительская группа",
+   "tr": "professional and amateur group",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "1d07caddce",
+   "ru": "высокие стандарты",
+   "tr": "high standards",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "cca9fe4415",
+   "ru": "Она меня останавливает",
+   "tr": "She stops me",
+   "note": "Daria · 2026-11-27 · correction : pas « она перестанет меня »",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "53a3e975a1",
+   "ru": "Она не злая",
+   "tr": "She's not mean",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "d71bf9d0d8",
+   "ru": "выбора нет",
+   "tr": "there's no choice",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "22b3c5afe7",
+   "ru": "бросить музыкальную школу",
+   "tr": "to quit music school",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "79a80f05bc",
+   "ru": "абьюзивные отношения",
+   "tr": "abusive relationship",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "0b335f1ba2",
+   "ru": "Не существует только одного способа учиться",
+   "tr": "There's no single way to learn",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "a607ca5ea7",
+   "ru": "точность",
+   "tr": "precision",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "a49ae8252b",
+   "ru": "скучная работа",
+   "tr": "boring work",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "ba82efdc3a",
+   "ru": "Учитесь, пока смотрите",
+   "tr": "Learn while you watch",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "6467b8d3e5",
+   "ru": "У меня аллергия на это",
+   "tr": "I'm allergic to it",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "a456c587ec",
+   "ru": "новая среда",
+   "tr": "new environment",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "f11342313c",
+   "ru": "маленькие вещи",
+   "tr": "little things",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "7b6727008c",
+   "ru": "пропустить шаг",
+   "tr": "to skip a step",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "2dd3287d82",
+   "ru": "Я принял это",
+   "tr": "I embraced it",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "280e456d67",
+   "ru": "ноты с точкой",
+   "tr": "dotted notes",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "f4e621b764",
+   "ru": "четверть с точкой и восьмая",
+   "tr": "dotted quarter and eighth",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "ea5d22006d",
+   "ru": "отрывисто",
+   "tr": "staccato",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "b0d3db5895",
+   "ru": "нет часов",
+   "tr": "there's no clock",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "51cff1e659",
+   "ru": "штраф за парковку",
+   "tr": "parking fine",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "0e5f330478",
+   "ru": "Ты попал",
+   "tr": "You're stuck now",
+   "note": "Daria · 2026-11-27 · familier",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "998976508a",
+   "ru": "Я боюсь такую страсть",
+   "tr": "I'm scared of that kind of passion",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "a754dd22d3",
+   "ru": "Я иду никуда",
+   "tr": "I'm getting nowhere",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "1d074415b7",
+   "ru": "базовая база",
+   "tr": "the very basics",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "b12f385344",
+   "ru": "субтитры",
+   "tr": "subtitles",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "8d03c735f3",
+   "ru": "во взрослом возрасте",
+   "tr": "as an adult",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "b0d19c8af9",
+   "ru": "хорошо играть на пианино",
+   "tr": "to play the piano well",
+   "note": "Daria · 2026-11-27 · correction : pas « стать хорошим » (хорошо + verbe)",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
+   "id": "39ed50a733",
+   "ru": "Она мне снится",
+   "tr": "I dream about her",
+   "note": "Daria · 2026-11-27",
+   "tags": [
+    "cours-2026-11-27-daria"
+   ]
+  },
+  {
    "id": "880fd7dd34",
    "ru": "У тебя тоже всё хорошо, как ни странно",
    "tr": "You're doing fine too, strangely enough",
