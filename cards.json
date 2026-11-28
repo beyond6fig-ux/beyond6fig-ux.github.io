@@ -1,6 +1,492 @@
 {
  "cards": [
   {
+   "id": "ccd60f5d5b",
+   "ru": "на балконе",
+   "tr": "on the balcony",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "891da1d4b0",
+   "ru": "Кто-то стучал в дверь",
+   "tr": "Someone was knocking at the door",
+   "note": "Daria · 2026-11-28 · стучать ; звонить = sonner",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "87a0b294b0",
+   "ru": "открыть дверь человеку",
+   "tr": "to open the door to someone",
+   "note": "Daria · 2026-11-28 · datif",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "44b4de1881",
+   "ru": "лимонный сок",
+   "tr": "lemon juice",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "c0dd951941",
+   "ru": "Они любопытные",
+   "tr": "They're curious",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "94e89c8658",
+   "ru": "Я пришла домой в час ночи",
+   "tr": "I got home at 1 a.m.",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "29bfaa4148",
+   "ru": "Я передумала",
+   "tr": "I changed my mind",
+   "note": "Daria · 2026-11-28 · ≠ поменять мнение (changer d'opinion)",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "c2a93357f5",
+   "ru": "20 минут пешком",
+   "tr": "20 minutes on foot",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "a3912b6c1c",
+   "ru": "Я повысила цену",
+   "tr": "I raised the price",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "640322b7eb",
+   "ru": "делать фильтр",
+   "tr": "to filter",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "ad1d2065e4",
+   "ru": "самые дорогие",
+   "tr": "the most expensive ones",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "f378a1cf5a",
+   "ru": "Не хочешь кого-то встречать — обязательно встретишь",
+   "tr": "You always run into the person you want to avoid",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "bec19b8f45",
+   "ru": "ринопластика",
+   "tr": "nose job",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "14be7cb05b",
+   "ru": "стеклянная кожа",
+   "tr": "glass skin",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "dcfbebf07b",
+   "ru": "слишком вежливый",
+   "tr": "too polite",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "415631edbb",
+   "ru": "показушно",
+   "tr": "for show",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "3cc2e27521",
+   "ru": "Она неестественно вела себя",
+   "tr": "She was acting unnaturally",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "1497609cb9",
+   "ru": "парижанка",
+   "tr": "Parisian woman",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "b6498cb80e",
+   "ru": "Мы столкнулись",
+   "tr": "We bumped into each other",
+   "note": "Daria · 2026-11-28 · ≠ врезаться (en voiture)",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "03c243f540",
+   "ru": "кальянный бар",
+   "tr": "hookah bar",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "caa2cbbcf3",
+   "ru": "Ты очень быстро учишь русский",
+   "tr": "You're learning Russian very fast",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "59a09cfa6d",
+   "ru": "Я могу помочь",
+   "tr": "I can help",
+   "note": "Daria · 2026-11-28 · correction : pas « помогает »",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "e5089dd56f",
+   "ru": "Когда мы расстались",
+   "tr": "When we broke up",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "99d6ce3a86",
+   "ru": "Она злила меня",
+   "tr": "She was making me angry",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "07e21808f3",
+   "ru": "бросить на улице",
+   "tr": "to leave out on the street",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "baecf9e5d7",
+   "ru": "переехать",
+   "tr": "to move (house)",
+   "note": "Daria · 2026-11-28 · correction : pas « перевернуться » (se retourner)",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "0ef0f38afb",
+   "ru": "приехать к ней",
+   "tr": "to come and see her",
+   "note": "Daria · 2026-11-28 · pas besoin de « visit »",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "bc4e8cc842",
+   "ru": "не говоря всей ситуации",
+   "tr": "without telling the whole situation",
+   "note": "Daria · 2026-11-28 · деепричастие",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "6178d132b1",
+   "ru": "с чемоданом",
+   "tr": "with a suitcase",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "07de2455d2",
+   "ru": "Их было двое",
+   "tr": "There were two of them",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "daa62eae9c",
+   "ru": "токсичные отношения",
+   "tr": "toxic relationship",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "4fe1c26460",
+   "ru": "Мне было стыдно",
+   "tr": "I was embarrassed",
+   "note": "Daria · 2026-11-28 · ≠ вина (faute)",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "411a8e7c0e",
+   "ru": "аккуратист",
+   "tr": "neat freak",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "8f37cff61a",
+   "ru": "чистюля",
+   "tr": "clean freak",
+   "note": "Daria · 2026-11-28 · de « чистый »",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "01d3c471a1",
+   "ru": "Это было облегчение",
+   "tr": "It was a relief",
+   "note": "Daria · 2026-11-28 · pas « я был relieved »",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "8a4d876ceb",
+   "ru": "незавершённая история",
+   "tr": "unfinished story",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "1ec72785a7",
+   "ru": "вилами по воде писано",
+   "tr": "it's far from certain",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "0d941b87c6",
+   "ru": "вилы",
+   "tr": "pitchfork",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "4f2f8d3c51",
+   "ru": "в песке",
+   "tr": "in the sand",
+   "note": "Daria · 2026-11-28 · correction : pas « в песоке »",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "0b5193edba",
+   "ru": "разбирайся с этим",
+   "tr": "deal with it",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "fe7575af97",
+   "ru": "упрямая",
+   "tr": "stubborn",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "920c2dfce2",
+   "ru": "американские горки",
+   "tr": "roller coaster",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "c24cd4cc0a",
+   "ru": "над нами",
+   "tr": "above us",
+   "note": "Daria · 2026-11-28 · correction : pas « под нами »",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "7a9048ead5",
+   "ru": "колода таро",
+   "tr": "tarot deck",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "4f7ce523a4",
+   "ru": "вытянуть карты",
+   "tr": "to draw cards",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "8b4c88d03a",
+   "ru": "большое изменение",
+   "tr": "big change",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "ec0e8bcd66",
+   "ru": "мягкий тёплый свет",
+   "tr": "soft warm light",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "a400995402",
+   "ru": "гадать на картах",
+   "tr": "to tell fortunes with cards",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "d6e71583f2",
+   "ru": "догадаться",
+   "tr": "to figure out",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "992cb41534",
+   "ru": "цыганка",
+   "tr": "Roma woman",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "586018c98e",
+   "ru": "бабуля",
+   "tr": "granny",
+   "note": "Daria · 2026-11-28 · diminutif ; мамуля, папуля",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "cf076702df",
+   "ru": "предпочтения",
+   "tr": "preferences",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "1724bf590b",
+   "ru": "Иди отсюда!",
+   "tr": "Get out of here!",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
+   "id": "15b6dd1db3",
+   "ru": "Почти выходной",
+   "tr": "Almost a day off",
+   "note": "Daria · 2026-11-28",
+   "tags": [
+    "cours-2026-11-28-daria"
+   ]
+  },
+  {
    "id": "b1ecf5fc32",
    "ru": "У меня болит плечо",
    "tr": "My shoulder hurts",
