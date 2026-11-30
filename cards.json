@@ -1,6 +1,429 @@
 {
  "cards": [
   {
+   "id": "7e5a0cf6d9",
+   "ru": "достичь цели",
+   "tr": "to reach a goal",
+   "note": "Zoya · 2026-11-30 · correction : pas « достичь целу » (génitif)",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "6418f20344",
+   "ru": "новый месяц, новый план",
+   "tr": "new month, new plan",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "4a4ced0ed2",
+   "ru": "владелец автошколы",
+   "tr": "owner of the driving school",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "eb7648d8d1",
+   "ru": "плюс-минус",
+   "tr": "give or take",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "71a631e97d",
+   "ru": "Если ты не умираешь, ты идёшь в школу",
+   "tr": "If you're not dying, you go to school",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "a1629652fe",
+   "ru": "попей горячий чай",
+   "tr": "drink some hot tea",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "e89c971b7f",
+   "ru": "Это несправедливая ситуация",
+   "tr": "It's an unfair situation",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "435e83f08a",
+   "ru": "Зато есть солнце",
+   "tr": "But at least there's sun",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "5b565b9698",
+   "ru": "в эпоху ИИ",
+   "tr": "in the age of AI",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "2c64c2bddf",
+   "ru": "чтобы достичь успеха",
+   "tr": "to achieve success",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "525a77df5f",
+   "ru": "больше денег",
+   "tr": "more money",
+   "note": "Zoya · 2026-11-30 · correction : pas « более денег »",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "67bd9a28cf",
+   "ru": "В каком порядке?",
+   "tr": "In what order?",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "b67d51aacc",
+   "ru": "новая бывшая девушка",
+   "tr": "a new ex-girlfriend",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "eb62a918f8",
+   "ru": "Она подошла ко мне",
+   "tr": "She came up to me",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "c203971492",
+   "ru": "шпионка",
+   "tr": "spy (f.)",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "49db6e2003",
+   "ru": "написать в тетрадь",
+   "tr": "to write in a notebook",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "2cd5347af0",
+   "ru": "чтобы мы увиделись",
+   "tr": "so that we meet up",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "5d87617d05",
+   "ru": "назначить встречу",
+   "tr": "to set up a meeting",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "c927fdb0f9",
+   "ru": "Она заинтересована во мне",
+   "tr": "She's interested in me",
+   "note": "Zoya · 2026-11-30 · ≠ ей интересно (état)",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "e6157c36e2",
+   "ru": "написать тебе",
+   "tr": "to write to you",
+   "note": "Zoya · 2026-11-30 · correction : pas « написать к тебе »",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "5fc35a75f7",
+   "ru": "Я был заблокирован",
+   "tr": "I was blocked",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "104a462071",
+   "ru": "похвастаться перед ней",
+   "tr": "to show off in front of her",
+   "note": "Zoya · 2026-11-30 · флексить = argot",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "81ba40a641",
+   "ru": "Вы собираете бинго?",
+   "tr": "Are you collecting a bingo?",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "ca42ae5d5b",
+   "ru": "из Болгарии",
+   "tr": "from Bulgaria",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "714f15e3bf",
+   "ru": "Вселенная посылает знаки",
+   "tr": "The universe is sending signs",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "ef4f12083c",
+   "ru": "Она вела себя как сталкер",
+   "tr": "She behaved like a stalker",
+   "note": "Zoya · 2026-11-30 · correction : pas « ведёла »",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "4eda54e157",
+   "ru": "Я желаю вам хорошего дня",
+   "tr": "I wish you a good day",
+   "note": "Zoya · 2026-11-30 · желать + génitif",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "9980a4b100",
+   "ru": "глубоко в саморазвитии",
+   "tr": "deep into self-development",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "581e0bf061",
+   "ru": "Я заблокировал её",
+   "tr": "I blocked her",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "fb21094a57",
+   "ru": "Она ответила мемом",
+   "tr": "She replied with a meme",
+   "note": "Zoya · 2026-11-30 · correction : sans « с » (instrumental)",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "91f565dd9e",
+   "ru": "заинтересованность",
+   "tr": "(level of) interest",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "19a56e147c",
+   "ru": "гладко",
+   "tr": "smoothly",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "cc3f1aa138",
+   "ru": "не по делу",
+   "tr": "not on business",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "7f023f0321",
+   "ru": "черногорка",
+   "tr": "Montenegrin woman",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "ac9932cb29",
+   "ru": "Это не считается",
+   "tr": "That doesn't count",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "639f4be1ca",
+   "ru": "смириться с правдой",
+   "tr": "to come to terms with the truth",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "8824ac5a28",
+   "ru": "мастер маникюра",
+   "tr": "nail technician",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "434945c28b",
+   "ru": "в недвижимости",
+   "tr": "in real estate",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "0adf6ae4cd",
+   "ru": "дизайн интерьеров",
+   "tr": "interior design",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "20e95f9318",
+   "ru": "Из-за этого",
+   "tr": "Because of that",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "bd3d7e1281",
+   "ru": "ссылка на профиль",
+   "tr": "link to the profile",
+   "note": "Zoya · 2026-11-30 · correction : pas « к профилю »",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "462313966b",
+   "ru": "нумеролог",
+   "tr": "numerologist",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "8c297ec224",
+   "ru": "кондитер",
+   "tr": "pastry chef",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "60b1de818b",
+   "ru": "туфли на высоком каблуке",
+   "tr": "high heels",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "779627fb32",
+   "ru": "Я тороплюсь",
+   "tr": "I'm in a hurry",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "b05dc74ac4",
+   "ru": "закончить упражнение",
+   "tr": "to finish the exercise",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
+   "id": "3e8ab43d69",
+   "ru": "на завтра",
+   "tr": "for tomorrow",
+   "note": "Zoya · 2026-11-30",
+   "tags": [
+    "cours-2026-11-30-zoya"
+   ]
+  },
+  {
    "id": "ccd60f5d5b",
    "ru": "на балконе",
    "tr": "on the balcony",
