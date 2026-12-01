@@ -1,6 +1,537 @@
 {
  "cards": [
   {
+   "id": "f34528398a",
+   "ru": "Очень печально",
+   "tr": "It's very sad",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "43d7e49221",
+   "ru": "Я отказалась",
+   "tr": "I declined",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "e13c6de2a5",
+   "ru": "сдать на права",
+   "tr": "to pass the driving test",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "9bc0c683d0",
+   "ru": "сплошная двойная линия",
+   "tr": "double solid line",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "2346a51f28",
+   "ru": "Это не так плохо, как я думала",
+   "tr": "It's not as bad as I thought",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "79afcacc67",
+   "ru": "студенческие права",
+   "tr": "learner's permit",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "87985dc1a3",
+   "ru": "Это незаконно",
+   "tr": "It's illegal",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "9b020dd6ac",
+   "ru": "Я очень нервничаю из-за этого",
+   "tr": "I'm very nervous about it",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "e2e9d3080b",
+   "ru": "Нельзя ломать",
+   "tr": "Don't break things",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "5384218388",
+   "ru": "быть няней",
+   "tr": "to babysit",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "312554b771",
+   "ru": "помидор",
+   "tr": "tomato",
+   "note": "Zoya · 2026-12-01 · correction : pas « помодоро »",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "698107089a",
+   "ru": "Я режу",
+   "tr": "I cut",
+   "note": "Zoya · 2026-12-01 · correction : pas « я резаю »",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "fb4f28ef3a",
+   "ru": "смотреть на их тарелку",
+   "tr": "to look at their plate",
+   "note": "Zoya · 2026-12-01 · смотреть на + accusatif",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "95dd579271",
+   "ru": "спрятать яйца под хлеб",
+   "tr": "to hide the eggs under the bread",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "f394db37cf",
+   "ru": "передник",
+   "tr": "apron",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "6410252f58",
+   "ru": "10 000 шагов",
+   "tr": "10,000 steps",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "6a4a7fb973",
+   "ru": "у неё шило в жопе",
+   "tr": "she can't sit still",
+   "note": "Zoya · 2026-12-01 · vulgaire",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "dd733db3a3",
+   "ru": "Я их предупредил",
+   "tr": "I warned them",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "daece2caf6",
+   "ru": "смеяться над теми, кто проиграл",
+   "tr": "to laugh at those who lost",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "4be7848eb9",
+   "ru": "быть самым терпеливым",
+   "tr": "to be the most patient",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "f5162edd2e",
+   "ru": "сортер",
+   "tr": "shape sorter (toy)",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "a5a2da991b",
+   "ru": "удочка",
+   "tr": "fishing rod",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "cb0c9c046e",
+   "ru": "психовать",
+   "tr": "to throw a fit",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "e9640a3f43",
+   "ru": "построить башню",
+   "tr": "to build a tower",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "7b20779209",
+   "ru": "Что-то смешное произошло",
+   "tr": "Something funny happened",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "48f218d17d",
+   "ru": "ассистентка",
+   "tr": "assistant (f.)",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "4e3c10a45a",
+   "ru": "выбрать подарки",
+   "tr": "to choose presents",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "8a4283b4d1",
+   "ru": "принести подарки сюда",
+   "tr": "to bring the presents here",
+   "note": "Zoya · 2026-12-01 · correction : pas « здесь »",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "58c31aa1b0",
+   "ru": "запаковать подарки",
+   "tr": "to wrap the presents",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "f2cbd319b2",
+   "ru": "подарить на Рождество",
+   "tr": "to give for Christmas",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "44798e61ee",
+   "ru": "Что она хочет?",
+   "tr": "What does she want?",
+   "note": "Zoya · 2026-12-01 · correction : pas « как она хочет »",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "97ff0bd4f5",
+   "ru": "не женственная",
+   "tr": "not feminine",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "94eabafc0b",
+   "ru": "пользоваться услугами",
+   "tr": "to use someone's services",
+   "note": "Zoya · 2026-12-01 · пользоваться + instrumental ; использовать + accusatif",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "ab11406bd3",
+   "ru": "Он украл мою ручку",
+   "tr": "He stole my pen",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "2e8c2d295f",
+   "ru": "левша",
+   "tr": "left-handed person",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "47fa2d85da",
+   "ru": "левой рукой",
+   "tr": "with the left hand",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "710f30b64c",
+   "ru": "чернила",
+   "tr": "ink",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "131c62e3b1",
+   "ru": "Чернила не высыхают",
+   "tr": "The ink doesn't dry",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "829863838a",
+   "ru": "локальный мем",
+   "tr": "running gag, in-joke",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "6938ddbc02",
+   "ru": "трофей",
+   "tr": "trophy",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "dc09d8ee8c",
+   "ru": "Я положил руку в карман",
+   "tr": "I put my hand in my pocket",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "bab6fe3b5b",
+   "ru": "мы ужинали",
+   "tr": "we were having dinner",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "0c0dc036f9",
+   "ru": "Как олень в свете фар",
+   "tr": "Like a deer in the headlights",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "949eebd2a8",
+   "ru": "Имеем, что имеем",
+   "tr": "It is what it is",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "24478b5a22",
+   "ru": "Их парализует",
+   "tr": "They freeze up",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "bb6d9397b4",
+   "ru": "недостаточно кислорода",
+   "tr": "not enough oxygen",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "9dc67d0086",
+   "ru": "Она стесняется",
+   "tr": "She's shy",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "bedd41fdc8",
+   "ru": "плюс тысяча баллов",
+   "tr": "a thousand extra points",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "bdab65bc79",
+   "ru": "вводные конструкции",
+   "tr": "parenthetical phrases",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "d00b686f73",
+   "ru": "Инфляция съела часть роста",
+   "tr": "Inflation ate up part of the growth",
+   "note": "Zoya · 2026-12-01 · perfectif = résultat",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "0d623e5c4a",
+   "ru": "предвыборная гонка",
+   "tr": "election race",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "61b20fa093",
+   "ru": "первый раунд выборов",
+   "tr": "first round of the elections",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "b41f69ea64",
+   "ru": "джудоист",
+   "tr": "judoka",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "f774dfddbd",
+   "ru": "запинаться",
+   "tr": "to stammer",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "8633d2fabe",
+   "ru": "Он был на телевидении",
+   "tr": "He was on TV",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "48dd851428",
+   "ru": "Он зелёный",
+   "tr": "He's green, inexperienced",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "ddbda2a87b",
+   "ru": "О, неужели?",
+   "tr": "Oh, really?",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "17aadb73f0",
+   "ru": "в итоге",
+   "tr": "as a result, in the end",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
+   "id": "9ebdef7f7a",
+   "ru": "иными словами",
+   "tr": "in other words",
+   "note": "Zoya · 2026-12-01",
+   "tags": [
+    "cours-2026-12-01-zoya"
+   ]
+  },
+  {
    "id": "7e5a0cf6d9",
    "ru": "достичь цели",
    "tr": "to reach a goal",
