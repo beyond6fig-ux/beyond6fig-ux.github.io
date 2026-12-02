@@ -1,6 +1,429 @@
 {
  "cards": [
   {
+   "id": "2c3df57206",
+   "ru": "Там моют пол",
+   "tr": "They're mopping the floor there",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "524907906b",
+   "ru": "Моё эго не приняло «нет»",
+   "tr": "My ego didn't accept \"no\"",
+   "note": "Zoya · 2026-12-02 · correction : pas « мой эго »",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "4408f3d33f",
+   "ru": "Такова жизнь",
+   "tr": "That's life",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "362f75d526",
+   "ru": "Мы сняли новое видео",
+   "tr": "We shot a new video",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "bd69d76ac4",
+   "ru": "телесуфлёр",
+   "tr": "teleprompter",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "110b5459ee",
+   "ru": "когда мы начали",
+   "tr": "when we started",
+   "note": "Zoya · 2026-12-02 · correction : pas « начинали »",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "d5298e38f3",
+   "ru": "Мы достигли успеха",
+   "tr": "We succeeded",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "97e944e857",
+   "ru": "переставить вещи в гостиной",
+   "tr": "to rearrange things in the living room",
+   "note": "Zoya · 2026-12-02 · correction : pas « в гостиную »",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "7808cebbef",
+   "ru": "сделать перестановку",
+   "tr": "to rearrange the furniture",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "fd0890c842",
+   "ru": "работать за столом",
+   "tr": "to work at the table",
+   "note": "Zoya · 2026-12-02 · correction : pas « на столе »",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "b248377ed6",
+   "ru": "чтобы мне не было стыдно",
+   "tr": "so that I'm not ashamed",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "d8c3730b01",
+   "ru": "цели на новый год",
+   "tr": "New Year's goals",
+   "note": "Zoya · 2026-12-02 · correction : pas « для нового года »",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "10b130ada0",
+   "ru": "в следующем году",
+   "tr": "next year",
+   "note": "Zoya · 2026-12-02 · correction : pas « в следующий год »",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "20d67e517e",
+   "ru": "два языка одновременно",
+   "tr": "two languages at once",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "df4babd342",
+   "ru": "Они расстались",
+   "tr": "They broke up",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "626d4982f5",
+   "ru": "социальное давление",
+   "tr": "social pressure",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "9f358d0d30",
+   "ru": "Ты обещал мне",
+   "tr": "You promised me",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "bb937dfeaf",
+   "ru": "подчеркнуть",
+   "tr": "to underline",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "339839107e",
+   "ru": "моя реальность",
+   "tr": "my reality",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "6659c36d47",
+   "ru": "единственный бизнес",
+   "tr": "the only business",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "693b6571fc",
+   "ru": "Мой паспорт заканчивается",
+   "tr": "My passport is expiring",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "298cae35bb",
+   "ru": "свободное время",
+   "tr": "free time",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "329bd22306",
+   "ru": "закончить обучение",
+   "tr": "to finish the training",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "f3271a16aa",
+   "ru": "Все дети заразились",
+   "tr": "All the children caught it",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "7601d12c2d",
+   "ru": "воспитательница",
+   "tr": "nursery teacher",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "69a27b1fb9",
+   "ru": "сопли",
+   "tr": "snot",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "7d3c5a7e16",
+   "ru": "ясли",
+   "tr": "nursery, crèche",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "ccec6a5e7c",
+   "ru": "работа из дома",
+   "tr": "remote work",
+   "note": "Zoya · 2026-12-02 · on ne dit pas « remote »",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "16858390e6",
+   "ru": "говоря о смерти",
+   "tr": "speaking of death",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "ae3171d022",
+   "ru": "прожить хорошую жизнь",
+   "tr": "to live a good life",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "9d136e87e6",
+   "ru": "работать до конца",
+   "tr": "to work until the end",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "4b70e147b9",
+   "ru": "50 оттенков серого",
+   "tr": "Fifty Shades of Grey",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "35f00e68f5",
+   "ru": "крепость",
+   "tr": "fortress",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "1387939766",
+   "ru": "Я был разочарован",
+   "tr": "I was disappointed",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "46efcd899e",
+   "ru": "фанатка",
+   "tr": "fan (f.)",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "65813b197c",
+   "ru": "фанфик",
+   "tr": "fan fiction",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "4ff0150f76",
+   "ru": "загадочный",
+   "tr": "mysterious",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "6eed1b3418",
+   "ru": "малышка",
+   "tr": "baby girl (endearment)",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "e1f54498df",
+   "ru": "кринжовый фильм",
+   "tr": "cringe film",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "02ca1f5144",
+   "ru": "насколько он хорош",
+   "tr": "how good it is",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "e803f9311e",
+   "ru": "книга с автографом",
+   "tr": "signed book",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "4bf9ce1aeb",
+   "ru": "на полке",
+   "tr": "on the shelf",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "686222eaaa",
+   "ru": "развиться",
+   "tr": "to develop",
+   "note": "Zoya · 2026-12-02 · correction : pas « развититься »",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "43d4af9be2",
+   "ru": "миф",
+   "tr": "myth",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "877b7ae6f8",
+   "ru": "Диаграммы свидетельствуют об ином",
+   "tr": "The charts show otherwise",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "4e90964a35",
+   "ru": "Экономика продолжала расти",
+   "tr": "The economy kept growing",
+   "note": "Zoya · 2026-12-02",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
+   "id": "f92c34b493",
+   "ru": "Пенсия выросла в 3 раза за 7 лет",
+   "tr": "The pension tripled in 7 years",
+   "note": "Zoya · 2026-12-02 · за + accusatif = durée",
+   "tags": [
+    "cours-2026-12-02-zoya"
+   ]
+  },
+  {
    "id": "f34528398a",
    "ru": "Очень печально",
    "tr": "It's very sad",
