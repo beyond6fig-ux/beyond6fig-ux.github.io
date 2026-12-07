@@ -1,6 +1,438 @@
 {
  "cards": [
   {
+   "id": "5f4fa31e56",
+   "ru": "Ничего страшного",
+   "tr": "No worries",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "69bb4cb035",
+   "ru": "поменять машину",
+   "tr": "to swap the car",
+   "note": "Zoya · 2026-12-07 · correction : pas « изменить » (= modifier)",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "638bd23c27",
+   "ru": "арендовать машину",
+   "tr": "to rent a car",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "52f30f99d2",
+   "ru": "больше чем на 3 месяца",
+   "tr": "for more than 3 months",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "3990b20954",
+   "ru": "наконец-то",
+   "tr": "at last",
+   "note": "Zoya · 2026-12-07 · ≠ в конце (à la fin)",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "fecc3f4d32",
+   "ru": "в 9 часов",
+   "tr": "at 9 o'clock",
+   "note": "Zoya · 2026-12-07 · correction : pas « на 9 часов »",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "61b129260f",
+   "ru": "Машина не готова",
+   "tr": "The car isn't ready",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "281c34a0b4",
+   "ru": "потерять время",
+   "tr": "to waste time",
+   "note": "Zoya · 2026-12-07 · провести время = passer du temps",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "ac25601556",
+   "ru": "машина получше",
+   "tr": "a better car",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "cf03cc4616",
+   "ru": "за категорию машины",
+   "tr": "for the car category",
+   "note": "Zoya · 2026-12-07 · платить за + accusatif",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "2dca56a5b4",
+   "ru": "длинная красная царапина",
+   "tr": "a long red scratch",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "e92a3fc196",
+   "ru": "отчаянная домохозяйка",
+   "tr": "desperate housewife",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "151de1d0c3",
+   "ru": "Очень влажно",
+   "tr": "It's very humid",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "a836bec519",
+   "ru": "отморозить лицо",
+   "tr": "to get frostbite on the face",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "2cc07fa089",
+   "ru": "бордовый",
+   "tr": "burgundy",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "ae2a0226ee",
+   "ru": "балаклава",
+   "tr": "balaclava",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "4b0dcd3761",
+   "ru": "встретить кого / встретиться с кем",
+   "tr": "to run into someone / to meet up with someone",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "c97b7bb0f3",
+   "ru": "разблокировать",
+   "tr": "to unblock",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "5881712308",
+   "ru": "Я забрал её из дома",
+   "tr": "I picked her up from home",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "1836f035d1",
+   "ru": "Это только начало",
+   "tr": "This is only the beginning",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "446930f437",
+   "ru": "Контракт на квартиру закончился",
+   "tr": "The flat lease ended",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "b282a73aa2",
+   "ru": "С тех пор как они подруги",
+   "tr": "Since they became friends",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "ecf9f64666",
+   "ru": "послать видео Йоле",
+   "tr": "to send the video to Yola",
+   "note": "Zoya · 2026-12-07 · correction : sans « к » (послать + datif)",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "888b549d86",
+   "ru": "суррогатная мать",
+   "tr": "surrogate mother",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "2bc54dc30c",
+   "ru": "авиакомпания",
+   "tr": "airline",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "0073769e2b",
+   "ru": "прилететь на вертолёте",
+   "tr": "to arrive by helicopter",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "cc45b41c02",
+   "ru": "частным рейсом",
+   "tr": "by private jet",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "3e02213402",
+   "ru": "золотой билет",
+   "tr": "golden ticket",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "72b54b55c9",
+   "ru": "мишленовский ресторан",
+   "tr": "Michelin-starred restaurant",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "9f65548eb5",
+   "ru": "ожерелье",
+   "tr": "necklace",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "e7ad62b857",
+   "ru": "идеальная возможность",
+   "tr": "the perfect opportunity",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "4f8dfa260e",
+   "ru": "Она удвоила усилия",
+   "tr": "She doubled down",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "926ae6eca9",
+   "ru": "Сколько тебе лет?",
+   "tr": "How old are you?",
+   "note": "Zoya · 2026-12-07 · correction : pas « сколько у тебя лет »",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "399823c655",
+   "ru": "Она вывела меня из себя",
+   "tr": "She drove me mad",
+   "note": "Zoya · 2026-12-07 · = разозлила, взбесила",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "2fd992aa10",
+   "ru": "Все средства хороши",
+   "tr": "All's fair",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "ccf710327f",
+   "ru": "Ты себя испортила",
+   "tr": "You ruined your looks",
+   "note": "Zoya · 2026-12-07 · « погубить » = trop dramatique",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "c468fb7f6a",
+   "ru": "благодаря тебе",
+   "tr": "thanks to you",
+   "note": "Zoya · 2026-12-07 · correction : pas « благодарю тебе »",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "692e5ebee3",
+   "ru": "никнейм",
+   "tr": "nickname, handle",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "a53b59107f",
+   "ru": "изменить круг друзей",
+   "tr": "to change one's circle of friends",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "1ca5717213",
+   "ru": "Я честный человек",
+   "tr": "I'm an honest person",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "e97d1e029e",
+   "ru": "вчетвером",
+   "tr": "the four of us",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "4b93c9fada",
+   "ru": "разбить сердце",
+   "tr": "to break someone's heart",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "359d253945",
+   "ru": "Она помешана на вас",
+   "tr": "She's obsessed with you",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "25c379d515",
+   "ru": "раненое животное",
+   "tr": "wounded animal",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "85f9738c3b",
+   "ru": "убедительная",
+   "tr": "convincing",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "91da84a480",
+   "ru": "Я был впечатлён",
+   "tr": "I was impressed",
+   "note": "Zoya · 2026-12-07 · correction : pas « впечатляющий » (impressionnant)",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "d96a50a591",
+   "ru": "непопулярное время",
+   "tr": "unpopular time slot",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
+   "id": "cc8af933b7",
+   "ru": "Я исправлю ситуацию",
+   "tr": "I'll sort it out",
+   "note": "Zoya · 2026-12-07",
+   "tags": [
+    "cours-2026-12-07-zoya"
+   ]
+  },
+  {
    "id": "349e29aa35",
    "ru": "другой фон",
    "tr": "a different background",
