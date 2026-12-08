@@ -1,6 +1,411 @@
 {
  "cards": [
   {
+   "id": "aa06a4043e",
+   "ru": "Я заболела.",
+   "tr": "I got sick.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "cca7362e60",
+   "ru": "Он приносит нам что-нибудь из детского сада.",
+   "tr": "He brings us something home from kindergarten.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "b70e8871d2",
+   "ru": "Никогда не происходило со мной.",
+   "tr": "It never happened to me.",
+   "note": "Zoya · 2026-12-08 · correction : pas « никогда не произошло у меня »",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "83ef9c8fd7",
+   "ru": "На улице идёт снегодождь.",
+   "tr": "It's sleeting outside.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "8f7015e4bd",
+   "ru": "Я заражу мою преподавательницу.",
+   "tr": "I'll infect my teacher.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "e54c96ca57",
+   "ru": "отменить занятие по вождению",
+   "tr": "to cancel the driving lesson",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "264ec02ecc",
+   "ru": "снять заклятие",
+   "tr": "to break the spell",
+   "note": "Zoya · 2026-12-08 · correction : pas « сломать »",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "0106ce2910",
+   "ru": "Он не снимет заклятие.",
+   "tr": "He won't break the spell (result).",
+   "note": "Zoya · 2026-12-08 · снимет = résultat, снимает = processus",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "4e79740a92",
+   "ru": "Я ей изменил.",
+   "tr": "I cheated on her.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "0105ebd0cd",
+   "ru": "Мы расстались 3 года назад.",
+   "tr": "We broke up 3 years ago.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "679f2638d0",
+   "ru": "Как часто вы видитесь?",
+   "tr": "How often do you see each other?",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "1dafcb6259",
+   "ru": "1 или 2 раза в год",
+   "tr": "once or twice a year",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "7e4db71122",
+   "ru": "Я хочу быть с ней снова.",
+   "tr": "I want to be with her again.",
+   "note": "Zoya · 2026-12-08 · correction : pas « ещё раз »",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "e5ca570fe7",
+   "ru": "снять квартиру на месяц",
+   "tr": "to rent an apartment for a month",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "2a1fd257bf",
+   "ru": "головная боль",
+   "tr": "headache",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "39cf02133d",
+   "ru": "наполовину колумбиец",
+   "tr": "half Colombian",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "1744bc3cbb",
+   "ru": "Я перенёс урок на четверг.",
+   "tr": "I moved the lesson to Thursday.",
+   "note": "Zoya · 2026-12-08 · correction : pas « переносил урок в четверг »",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "c178cf9e4a",
+   "ru": "Я так устал.",
+   "tr": "I'm so tired.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "56d55b8a9c",
+   "ru": "Люк, я твой отец.",
+   "tr": "Luke, I am your father.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "af288ca629",
+   "ru": "Отомсти за меня, сын мой.",
+   "tr": "Avenge me, my son.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "59030c9300",
+   "ru": "платить продавцу за покупку в кассе",
+   "tr": "to pay the seller for the purchase at the till",
+   "note": "Zoya · 2026-12-08 · платить кому + за что",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "b34b842f18",
+   "ru": "оплатить покупку",
+   "tr": "to pay for the purchase",
+   "note": "Zoya · 2026-12-08 · оплатить что (jamais кому)",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "8e6c23803f",
+   "ru": "выплачивать пенсии",
+   "tr": "to pay pensions (officially, regularly)",
+   "note": "Zoya · 2026-12-08 · выплатить что кому — organisation",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "8e5acae529",
+   "ru": "Государство выплачивает пенсии старым людям.",
+   "tr": "The state pays pensions to old people.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "331a4296e6",
+   "ru": "Университет выплачивает стипендии студентам.",
+   "tr": "The university pays scholarships to students.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "bb70f741cc",
+   "ru": "расплатиться с продавцом за покупку",
+   "tr": "to settle up with the seller for the purchase",
+   "note": "Zoya · 2026-12-08 · расплатиться с кем + за что",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "4753619e38",
+   "ru": "Я с тобой полностью расплатилась.",
+   "tr": "I've paid you back in full.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "dad9527c1f",
+   "ru": "Я расплатился за неё в кафе.",
+   "tr": "I paid for her at the café.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "d4b70b3034",
+   "ru": "Убери деньги, я заплачу за тебя.",
+   "tr": "Put your money away, I'll pay for you.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "a642a88454",
+   "ru": "Покупки оплачиваются в кассе справа.",
+   "tr": "Purchases are paid for at the till on the right.",
+   "note": "Zoya · 2026-12-08 · passif",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "b675cb865c",
+   "ru": "Премия выплачивается служащим банка.",
+   "tr": "The bonus is paid to the bank employees.",
+   "note": "Zoya · 2026-12-08 · passif",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "5fb994218d",
+   "ru": "Занимать места можно только тем, кто оплатил билеты.",
+   "tr": "Only those who paid for tickets may take seats.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "848e795200",
+   "ru": "Организаторы выплачивают победителям денежные призы.",
+   "tr": "The organisers pay cash prizes to the winners.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "1b9a954b50",
+   "ru": "Я оплачиваю массаж наличными.",
+   "tr": "I pay for the massage in cash.",
+   "note": "Zoya · 2026-12-08 · correction : pas « с наличными »",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "8243eca4b1",
+   "ru": "Он не выплатил долг банку.",
+   "tr": "He didn't pay off his debt to the bank.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "ba66d4c95f",
+   "ru": "Я ещё ни за что не заплатил.",
+   "tr": "I haven't paid for anything yet.",
+   "note": "Zoya · 2026-12-08 · correction : pas « не заплатил ничего »",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "6ccdffe7e3",
+   "ru": "Покупки не оплачиваются сами.",
+   "tr": "Purchases don't pay for themselves.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "9b86329872",
+   "ru": "А где волшебное слово?",
+   "tr": "What's the magic word?",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "770a5a51bd",
+   "ru": "выплата по кредиту",
+   "tr": "loan repayment",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "c62d0562c6",
+   "ru": "расплата",
+   "tr": "retribution, reckoning",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "bda8f293da",
+   "ru": "Одиночество — это плата за популярность.",
+   "tr": "Loneliness is the price of fame.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "f90e56dcd6",
+   "ru": "регулярный платёж",
+   "tr": "recurring payment",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "3b077a882d",
+   "ru": "плата за квартиру",
+   "tr": "rent payment",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "c140b21839",
+   "ru": "лгунья",
+   "tr": "liar (woman)",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
+   "id": "ce9d7cf13b",
+   "ru": "Сначала государству следовало бы расплатиться с долгами.",
+   "tr": "First the state ought to have paid off its debts.",
+   "note": "Zoya · 2026-12-08",
+   "tags": [
+    "cours-2026-12-08-zoya"
+   ]
+  },
+  {
    "id": "5f4fa31e56",
    "ru": "Ничего страшного",
    "tr": "No worries",
