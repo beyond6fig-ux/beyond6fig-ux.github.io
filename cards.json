@@ -1,6 +1,546 @@
 {
  "cards": [
   {
+   "id": "e7b0a0ebff",
+   "ru": "Сгенерируй мне идеального партнёра.",
+   "tr": "Generate my ideal partner for me.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "b274882c5a",
+   "ru": "идеальная пара",
+   "tr": "the perfect match",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "b41ec8484b",
+   "ru": "снежная лавина",
+   "tr": "avalanche (snowball effect)",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "47e76cbdad",
+   "ru": "Мы можем поменяться.",
+   "tr": "We can swap.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "7186afb6e3",
+   "ru": "Я немного разочарована.",
+   "tr": "I'm a bit disappointed.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "b9977e3815",
+   "ru": "Они могли бы быть братьями.",
+   "tr": "They could be brothers.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "25cca0641c",
+   "ru": "общеевропейская внешность",
+   "tr": "a generic European look",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "36c246949a",
+   "ru": "Он слишком нормальный.",
+   "tr": "He's too normal.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "6b6cc3d7a2",
+   "ru": "Будет ли она блондинкой или нет?",
+   "tr": "Will she be blonde or not?",
+   "note": "Zoya · 2026-12-10 · correction : pas « если она будет блондинкой »",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "d372c50fc9",
+   "ru": "Думает ли ИИ, что ты лесбиянка?",
+   "tr": "Does the AI think you're a lesbian?",
+   "note": "Zoya · 2026-12-10 · question indirecte avec ли",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "3885ea842e",
+   "ru": "Я попрошу сестру сделать задание.",
+   "tr": "I'll ask my sister to do the task.",
+   "note": "Zoya · 2026-12-10 · correction : pas « спрошу сестру делать »",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "64131fa903",
+   "ru": "сравнить фото",
+   "tr": "to compare photos",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "4ffc9c4940",
+   "ru": "Мы потратили много времени на технику.",
+   "tr": "We spent a lot of time on technique.",
+   "note": "Zoya · 2026-12-10 · correction : pas « повредили … на технике »",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "1339522114",
+   "ru": "Он недостаточно хорош.",
+   "tr": "He's not good enough.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "58eba7eacf",
+   "ru": "Она хороша.",
+   "tr": "She's good.",
+   "note": "Zoya · 2026-12-10 · forme courte féminine",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "fa3fccb521",
+   "ru": "бить линейкой",
+   "tr": "to hit with a ruler",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "3c6667b69a",
+   "ru": "Объясните ещё раз другими словами.",
+   "tr": "Explain again in other words.",
+   "note": "Zoya · 2026-12-10 · correction : pas « переобъяснить »",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "86380cbecb",
+   "ru": "Я долго не смогу практиковаться.",
+   "tr": "I won't be able to practise for a long time.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "281bb21d48",
+   "ru": "Он ставил на неё.",
+   "tr": "He bet on her.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "659601e406",
+   "ru": "делать ставку",
+   "tr": "to place a bet",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "826648a60f",
+   "ru": "Это никогда не происходило раньше.",
+   "tr": "That never happened before.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "0123059df7",
+   "ru": "Он сорвётся.",
+   "tr": "He'll relapse.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "5fa92ca12c",
+   "ru": "Он спустился.",
+   "tr": "He came downstairs.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "bfadb1dfdf",
+   "ru": "Мы играем в игру.",
+   "tr": "We're playing a game.",
+   "note": "Zoya · 2026-12-10 · correction : pas « играем игру »",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "e863ab7c04",
+   "ru": "две лжи и одна правда",
+   "tr": "two lies and a truth",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "426e4f64c1",
+   "ru": "Ты врёшь.",
+   "tr": "You're lying.",
+   "note": "Zoya · 2026-12-10 · = лжёшь",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "4d9802777e",
+   "ru": "Он бы разочаровался.",
+   "tr": "He'd have been disappointed.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "66a47f6739",
+   "ru": "Она работала шпионкой.",
+   "tr": "She worked as a spy.",
+   "note": "Zoya · 2026-12-10 · instrumental",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "6b474a305a",
+   "ru": "Там нет ничего интересного.",
+   "tr": "There's nothing interesting there.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "bb67b77005",
+   "ru": "сауна",
+   "tr": "sauna",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "0ee5ac78c1",
+   "ru": "Я заплатил врачу за это.",
+   "tr": "I paid the doctor for it.",
+   "note": "Zoya · 2026-12-10 · correction : pas « оплатил врача »",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "6a1ce5c34f",
+   "ru": "туннельное видение",
+   "tr": "tunnel vision",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "9f116a2e0c",
+   "ru": "Нужен рецепт.",
+   "tr": "You need a prescription.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "b891de2df4",
+   "ru": "Она ужасная повариха.",
+   "tr": "She's a terrible cook.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "c93b220c58",
+   "ru": "Мы будем соседями 7 дней.",
+   "tr": "We'll be neighbours for 7 days.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "28394c6bb0",
+   "ru": "в нескольких домах от меня",
+   "tr": "a few houses away from me",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "f882be02bb",
+   "ru": "случайные вещи",
+   "tr": "coincidences",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "97677b4679",
+   "ru": "Запомните свою мысль.",
+   "tr": "Hold that thought.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "c422bf223c",
+   "ru": "Вероятность где-то 1%.",
+   "tr": "The probability is about 1%.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "b786d38b68",
+   "ru": "удар ниже пояса",
+   "tr": "a low blow",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "f84e3a2ecd",
+   "ru": "Это хитрый план.",
+   "tr": "It's a cunning plan.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "48f99caf84",
+   "ru": "между рестораном и баром",
+   "tr": "between a restaurant and a bar",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "0a14a519d9",
+   "ru": "Она меня начинает пугать.",
+   "tr": "She's starting to scare me.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "a09d893d17",
+   "ru": "восточный календарь",
+   "tr": "the Chinese zodiac",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "abfe2038a8",
+   "ru": "Можешь мне наспойлерить.",
+   "tr": "You can spoil it for me.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "64e2007cb0",
+   "ru": "Его ранят пулей.",
+   "tr": "He gets shot.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "c8445a4936",
+   "ru": "носовой платок",
+   "tr": "handkerchief, pocket square",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "c31fac9dd6",
+   "ru": "сложить платок",
+   "tr": "to fold the handkerchief",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "8396f7db16",
+   "ru": "статуэтка",
+   "tr": "figurine",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "4c10ec112f",
+   "ru": "Тут соревнование невозможно.",
+   "tr": "There's no competing with that.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "0feea2c712",
+   "ru": "продать почку",
+   "tr": "to sell a kidney",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "fa9341cdc4",
+   "ru": "ходить на ярмарки",
+   "tr": "to go to Christmas markets",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "31799ef1b6",
+   "ru": "Это несправедливо.",
+   "tr": "That's not fair.",
+   "note": "Zoya · 2026-12-10 · correction : pas « неправильно »",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "624fac73af",
+   "ru": "Это меньше впечатляет.",
+   "tr": "It's less impressive.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "a6125a5738",
+   "ru": "повышение квалификации",
+   "tr": "professional development training",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "e6a371fb28",
+   "ru": "Этому видео минимум лет 10.",
+   "tr": "This video is at least 10 years old.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "1942a8a009",
+   "ru": "Он жив.",
+   "tr": "He's alive.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "8e9b34a7e9",
+   "ru": "нишевый предмет",
+   "tr": "a niche subject",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "16e638f574",
+   "ru": "Это длинный путь.",
+   "tr": "It's a long road.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
+   "id": "a118863c4f",
+   "ru": "Я достиг высокого уровня.",
+   "tr": "I've reached a high level.",
+   "note": "Zoya · 2026-12-10",
+   "tags": [
+    "cours-2026-12-10-zoya"
+   ]
+  },
+  {
    "id": "76bb78427d",
    "ru": "любовница",
    "tr": "mistress",
