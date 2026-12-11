@@ -1,6 +1,564 @@
 {
  "cards": [
   {
+   "id": "9b748cbba0",
+   "ru": "Я снимала под водой первый раз.",
+   "tr": "I filmed underwater for the first time.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "1f93311d93",
+   "ru": "черепаха",
+   "tr": "turtle",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "80ab6b838d",
+   "ru": "потрогать черепаху",
+   "tr": "to touch the turtle",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "b20191a9d0",
+   "ru": "Я не хочу стрессовать черепаху.",
+   "tr": "I don't want to stress the turtle.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "dfbfe456c6",
+   "ru": "полный чилл",
+   "tr": "total chill",
+   "note": "Daria · 2026-12-11 · сленг",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "496366a0a2",
+   "ru": "Я чиллю всё время.",
+   "tr": "I chill all the time.",
+   "note": "Daria · 2026-12-11 · сленг",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "6340da3636",
+   "ru": "Я буду чиллить.",
+   "tr": "I'll be chilling.",
+   "note": "Daria · 2026-12-11 · correction : pas « я чиллюсь »",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "d39add499e",
+   "ru": "с 1 января по 17-е",
+   "tr": "from 1 to 17 January",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "b37878fdcd",
+   "ru": "Какой ужас.",
+   "tr": "How awful.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "f1c7205eaa",
+   "ru": "Она рассталась с парнем.",
+   "tr": "She broke up with her boyfriend.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "bda165ede8",
+   "ru": "красить волосы",
+   "tr": "to dye one's hair",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "0d6518ceb6",
+   "ru": "стричь волосы",
+   "tr": "to cut one's hair",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "e912f268ae",
+   "ru": "Это очень радикально.",
+   "tr": "That's very radical.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "615a406424",
+   "ru": "Она попросила Таню посидеть с дочерью.",
+   "tr": "She asked Tanya to babysit her daughter.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "c4fc8f9805",
+   "ru": "в 30 метрах от меня",
+   "tr": "30 metres from me",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "b536fc3818",
+   "ru": "вот так",
+   "tr": "like this / like that",
+   "note": "Daria · 2026-12-11 · correction : pas « как это »",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "216d37f484",
+   "ru": "Тебе нужно больше использовать плечо.",
+   "tr": "You need to use your shoulder more.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "a7a3c120ee",
+   "ru": "за счёт плеча",
+   "tr": "by means of the shoulder",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "fa0794d398",
+   "ru": "Кисть почти не шевелится.",
+   "tr": "The wrist barely moves.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "0bff84030d",
+   "ru": "Она будет кричать на меня сильнее, чем обычно.",
+   "tr": "She'll shout at me more than usual.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "74dd9d46ca",
+   "ru": "лук и чеснок",
+   "tr": "onion and garlic",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "d1a19ef022",
+   "ru": "плов",
+   "tr": "pilaf",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "954a9ba25c",
+   "ru": "В моей жизни такое случалось.",
+   "tr": "That has happened in my life.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "fafa08f144",
+   "ru": "Он привык, что у него одна девушка.",
+   "tr": "He's used to having one girlfriend.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "b91cc5809a",
+   "ru": "послезавтра",
+   "tr": "the day after tomorrow",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "421249f1e6",
+   "ru": "Они пережили это.",
+   "tr": "They got through it.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "4c6e662d7d",
+   "ru": "Она норм.",
+   "tr": "She's cool.",
+   "note": "Daria · 2026-12-11 · сленг",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "6cebc31cee",
+   "ru": "Она ничего.",
+   "tr": "She's alright (not very enthusiastic).",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "c063302620",
+   "ru": "Она классная.",
+   "tr": "She's great.",
+   "note": "Daria · 2026-12-11 · plus enthousiaste",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "16ca2c8be9",
+   "ru": "Они все очень дружелюбные.",
+   "tr": "They're all very friendly.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "3346defd52",
+   "ru": "Еда могла испортиться.",
+   "tr": "The food could have gone off.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "916be1a987",
+   "ru": "в банановом листе",
+   "tr": "in a banana leaf",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "49056a391e",
+   "ru": "полкилограмма",
+   "tr": "half a kilo",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "7b09ad9ece",
+   "ru": "Мне нужна была еда срочно.",
+   "tr": "I urgently needed food.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "42d2ab8b25",
+   "ru": "Стоит однозначно.",
+   "tr": "It's definitely worth it.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "24efb4ddf3",
+   "ru": "акула",
+   "tr": "shark",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "aff2ba0deb",
+   "ru": "кит",
+   "tr": "whale",
+   "note": "Daria · 2026-12-11 · самое большое животное в мире",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "abebec3567",
+   "ru": "Куда деваться?",
+   "tr": "What else can I do?",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "8006376db2",
+   "ru": "Он подстригся.",
+   "tr": "He got a haircut.",
+   "note": "Daria · 2026-12-11 · correction : pas « украл волосы »",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "0063a33b93",
+   "ru": "Он не стригся лет 5-6.",
+   "tr": "He hadn't cut his hair for 5-6 years.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "a289031991",
+   "ru": "новое начало",
+   "tr": "a new beginning",
+   "note": "Daria · 2026-12-11 · ≠ сначала (at first)",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "fa5bde0017",
+   "ru": "Его перестала останавливать полиция.",
+   "tr": "The police stopped stopping him.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "f2bd4d2b18",
+   "ru": "идентичность",
+   "tr": "identity",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "ee59a82c7c",
+   "ru": "Тебе было лень.",
+   "tr": "You couldn't be bothered.",
+   "note": "Daria · 2026-12-11 · correction : pas « тебе было лениво »",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "61d9dc13b7",
+   "ru": "лучшая версия себя",
+   "tr": "the best version of oneself",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "b11147f1da",
+   "ru": "крутой мужик",
+   "tr": "a cool guy (gigachad)",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "d483bcb523",
+   "ru": "Будь мужиком.",
+   "tr": "Be a man.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "66c7eeb961",
+   "ru": "деревенский мужик",
+   "tr": "a country bumpkin",
+   "note": "Daria · 2026-12-11 · péjoratif",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "0a55121abf",
+   "ru": "нейтральный персонаж",
+   "tr": "a neutral character (NPC)",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "2553d149ed",
+   "ru": "Мы восстановили контакт.",
+   "tr": "We got back in touch.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "15aae908f3",
+   "ru": "Тебе пора внедрять сленг.",
+   "tr": "It's time for you to incorporate slang.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "9260615c0d",
+   "ru": "социальный маркер",
+   "tr": "a social marker",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "ed2038b6d3",
+   "ru": "бумерский сленг",
+   "tr": "boomer slang",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "eca0258b28",
+   "ru": "Как дела? — Да потихоньку.",
+   "tr": "How are you? – Oh, taking it easy.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "f9d1a52667",
+   "ru": "Давай поедем потихоньку, не будем торопиться.",
+   "tr": "Let's go slowly, no need to rush.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "7530bf2238",
+   "ru": "на расслабоне",
+   "tr": "relaxed, chilled",
+   "note": "Daria · 2026-12-11 · сленг",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "51e4b0e1a2",
+   "ru": "менять регистр",
+   "tr": "to switch register",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "fe5ad66814",
+   "ru": "признак мастерства",
+   "tr": "a sign of mastery",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "67c401a147",
+   "ru": "У тебя нейтральный регистр.",
+   "tr": "You speak in a neutral register.",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "351eb94996",
+   "ru": "уличный язык",
+   "tr": "street language",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "c947b43bcb",
+   "ru": "сильное влияние",
+   "tr": "a strong influence",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
+   "id": "cc17fb6238",
+   "ru": "4 урока подряд",
+   "tr": "4 lessons in a row",
+   "note": "Daria · 2026-12-11",
+   "tags": [
+    "cours-2026-12-11-daria"
+   ]
+  },
+  {
    "id": "e7b0a0ebff",
    "ru": "Сгенерируй мне идеального партнёра.",
    "tr": "Generate my ideal partner for me.",
