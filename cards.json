@@ -1,6 +1,501 @@
 {
  "cards": [
   {
+   "id": "3b1bc91194",
+   "ru": "смотреть на вашу ёлку",
+   "tr": "to look at your Christmas tree",
+   "note": "Zoya · 2026-12-14 · correction : pas « смотреть мою ёлку »",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "3b23aa06c4",
+   "ru": "живая ёлка",
+   "tr": "a real (living) Christmas tree",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "59264dd9b4",
+   "ru": "Я не собирался покупать ёлку.",
+   "tr": "I wasn't planning to buy a tree.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "be9050444e",
+   "ru": "Каждый раз я прошу о живой ёлке.",
+   "tr": "Every time I ask for a real tree.",
+   "note": "Zoya · 2026-12-14 · просить о чём",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "c1fbc251e3",
+   "ru": "Мои дочери будут рады, что у нас есть ёлка.",
+   "tr": "My daughters will be glad we have a tree.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "d54029a994",
+   "ru": "подарки под ёлкой",
+   "tr": "presents under the tree",
+   "note": "Zoya · 2026-12-14 · correction : pas « над ёлкой »",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "76645a70e8",
+   "ru": "одно из лучших воспоминаний детства",
+   "tr": "one of the best childhood memories",
+   "note": "Zoya · 2026-12-14 · correction : pas « запоминаний »",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "1c5ca915aa",
+   "ru": "убить дух Рождества",
+   "tr": "to kill the Christmas spirit",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "637336d3fc",
+   "ru": "игра на скорость",
+   "tr": "a speed game",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "2cd07d69a4",
+   "ru": "украшения для ёлки",
+   "tr": "Christmas tree decorations",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "eeb409267f",
+   "ru": "гирлянда",
+   "tr": "string of lights, garland",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "1fec60e8d4",
+   "ru": "украсить ёлку",
+   "tr": "to decorate the tree",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "5d4b16d96e",
+   "ru": "на фоне ёлки",
+   "tr": "against the backdrop of the tree",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "35daf3ded0",
+   "ru": "маленький шрифт",
+   "tr": "small print",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "26d3f104b7",
+   "ru": "достичь следующего уровня",
+   "tr": "to reach the next level",
+   "note": "Zoya · 2026-12-14 · достичь + génitif",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "31f71b4ec6",
+   "ru": "Там будет много старой лексики.",
+   "tr": "There'll be a lot of old vocabulary.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "f4e72273a1",
+   "ru": "электронная книга",
+   "tr": "e-book, e-reader",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "246de2acb4",
+   "ru": "выделить слово",
+   "tr": "to highlight a word",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "7fbd95ee3a",
+   "ru": "поднять уровень",
+   "tr": "to raise one's level",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "1983b397dd",
+   "ru": "Глаза — зеркало души.",
+   "tr": "The eyes are the mirror of the soul.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "78ebb6eb84",
+   "ru": "Он наслаждается тем, что узнаёт выражения.",
+   "tr": "He enjoys learning expressions.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "188cd54a2c",
+   "ru": "поколение альфа",
+   "tr": "Generation Alpha",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "84ce685150",
+   "ru": "Используй переводчик.",
+   "tr": "Use a translator.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "26e963bf3f",
+   "ru": "воздуханить",
+   "tr": "to make empty promises",
+   "note": "Zoya · 2026-12-14 · сленг",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "a8ba0181cf",
+   "ru": "воздухан",
+   "tr": "someone who promises and doesn't deliver",
+   "note": "Zoya · 2026-12-14 · сленг, léger",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "66bc016afa",
+   "ru": "Это не очень сильное оскорбление.",
+   "tr": "It's not a very strong insult.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "4d14260865",
+   "ru": "Она филолог.",
+   "tr": "She's a philologist.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "ca5c74f99a",
+   "ru": "лингвист",
+   "tr": "linguist",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "5dabf71997",
+   "ru": "редактор и корректор",
+   "tr": "editor and proofreader",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "d4c734d9aa",
+   "ru": "PR-отдел театра",
+   "tr": "the theatre's PR department",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "26d9ddf471",
+   "ru": "связь со СМИ",
+   "tr": "media relations",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "27a95c8d9e",
+   "ru": "копирайтер",
+   "tr": "copywriter",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "22c11ff076",
+   "ru": "тихая девочка",
+   "tr": "a quiet girl",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "6bbdb2b3ec",
+   "ru": "ставить таймер на время использования телефона",
+   "tr": "to set a screen-time timer",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "e517f4baf5",
+   "ru": "Родители за этим следят.",
+   "tr": "The parents keep an eye on it.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "4654c4992e",
+   "ru": "Мы записались к логопеду.",
+   "tr": "We booked an appointment with a speech therapist.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "ba61dc01fe",
+   "ru": "эмоциональная нагрузка",
+   "tr": "emotional load",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "9b2018c28e",
+   "ru": "компьютерные игры",
+   "tr": "video games",
+   "note": "Zoya · 2026-12-14 · correction : pas « играть игру »",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "ac79cc7ba5",
+   "ru": "Это помогло мне.",
+   "tr": "It helped me.",
+   "note": "Zoya · 2026-12-14 · correction : pas « поможет »",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "7b9b192492",
+   "ru": "черты характера",
+   "tr": "character traits",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "d3199d1e29",
+   "ru": "исследование близнецов",
+   "tr": "twin study",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "215aa8098b",
+   "ru": "Самое главное — показать, что чтение интересно.",
+   "tr": "The main thing is to show that reading is interesting.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "2637b04751",
+   "ru": "удовольствие от чтения",
+   "tr": "the pleasure of reading",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "9ae21d249a",
+   "ru": "Я была в восторге.",
+   "tr": "I was thrilled.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "c0e0c1858b",
+   "ru": "живая аудиокнига",
+   "tr": "a living audiobook",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "6b89735048",
+   "ru": "записать аудиокнигу",
+   "tr": "to record an audiobook",
+   "note": "Zoya · 2026-12-14 · correction : pas « снять »",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "671170ff74",
+   "ru": "Я купила тур и махнула на курорт.",
+   "tr": "I bought a tour and dashed off to a resort.",
+   "note": "Zoya · 2026-12-14 · махнуть (familier)",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "2ab8ebfa11",
+   "ru": "Оплата труда в Казани ниже, чем в столице.",
+   "tr": "Wages in Kazan are lower than in the capital.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "b63c737833",
+   "ru": "Клиенты потихоньку перетекали в банки-конкуренты.",
+   "tr": "Customers were gradually drifting to rival banks.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "17d1015f3d",
+   "ru": "Какова плата за день проживания?",
+   "tr": "What's the daily rate?",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "2bb09f6330",
+   "ru": "Такой будет твоя расплата за неверность.",
+   "tr": "That will be your punishment for infidelity.",
+   "note": "Zoya · 2026-12-14 · расплата = dramatique",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "d0d3c39fba",
+   "ru": "После долгих лет обмана наступила расплата.",
+   "tr": "After long years of deceit came the reckoning.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "e6d197ac31",
+   "ru": "Государство задерживает текущие выплаты.",
+   "tr": "The state is delaying current payments.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "13b23b452c",
+   "ru": "платежи",
+   "tr": "payments",
+   "note": "Zoya · 2026-12-14 · mot purement économique",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
+   "id": "a8c3a9e82a",
+   "ru": "У моих студентов трудный день.",
+   "tr": "My students are having a hard day.",
+   "note": "Zoya · 2026-12-14",
+   "tags": [
+    "cours-2026-12-14-zoya"
+   ]
+  },
+  {
    "id": "9b748cbba0",
    "ru": "Я снимала под водой первый раз.",
    "tr": "I filmed underwater for the first time.",
