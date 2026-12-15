@@ -1,6 +1,645 @@
 {
  "cards": [
   {
+   "id": "8f94db6582",
+   "ru": "Мне не становится лучше.",
+   "tr": "I'm not getting any better.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "4bc33db25c",
+   "ru": "Насморк перешёл на глаза.",
+   "tr": "The runny nose spread to the eyes.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "d6eaef6316",
+   "ru": "Нам выписали капли.",
+   "tr": "We were prescribed drops.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "11b369842f",
+   "ru": "глазные капли",
+   "tr": "eye drops",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "983ec84a5e",
+   "ru": "пойти за каплями",
+   "tr": "to go get the drops",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "6ef45cc88b",
+   "ru": "полный бардак",
+   "tr": "a complete mess",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "f34c5358fa",
+   "ru": "От мамы только ангел может быть.",
+   "tr": "From mum, only an angel can come.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "4b4e9475e1",
+   "ru": "получить штраф",
+   "tr": "to get a fine",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "635ada20b4",
+   "ru": "платить за парковку через приложение",
+   "tr": "to pay for parking through the app",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "3ac8cdaa5f",
+   "ru": "Я плачу за машину.",
+   "tr": "I pay for the car.",
+   "note": "Zoya · 2026-12-15 · correction : pas « я плачу машину »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "927847d7d5",
+   "ru": "менять машину",
+   "tr": "to change the car",
+   "note": "Zoya · 2026-12-15 · correction : pas « переменять машину »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "4d8396b1dc",
+   "ru": "номер машины",
+   "tr": "licence plate number",
+   "note": "Zoya · 2026-12-15 · correction : pas « матрикуляция »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "e078f39ef6",
+   "ru": "Это закон.",
+   "tr": "It's the law.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "0ff904c579",
+   "ru": "шарм",
+   "tr": "charm (an attraction you can't explain)",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "d440166e29",
+   "ru": "привлекательность",
+   "tr": "attractiveness (objective good looks)",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "a14fc5583d",
+   "ru": "Он вроде бы некрасивый, но у него есть шарм.",
+   "tr": "He's not really handsome, but he has charm.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "f8181d68c5",
+   "ru": "Не сработало.",
+   "tr": "It didn't work.",
+   "note": "Zoya · 2026-12-15 · correction : pas « не работало »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "ff396ea93b",
+   "ru": "на моих глазах",
+   "tr": "before my very eyes",
+   "note": "Zoya · 2026-12-15 · correction : pas « перед моими глазами »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "971f68b071",
+   "ru": "оспорить штраф",
+   "tr": "to contest a fine",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "9d50855485",
+   "ru": "Я заплатил за Uber.",
+   "tr": "I paid for the Uber.",
+   "note": "Zoya · 2026-12-15 · correction : pas « я платил Uber »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "638cd7adfb",
+   "ru": "Был ужас.",
+   "tr": "It was awful.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "f35dbf1d5d",
+   "ru": "координация двумя руками",
+   "tr": "two-hand coordination",
+   "note": "Zoya · 2026-12-15 · correction : pas « координация с двумя руками »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "f47e2de2d3",
+   "ru": "Она спросила меня, могу ли я зайти в её салон.",
+   "tr": "She asked me if I could drop by her salon.",
+   "note": "Zoya · 2026-12-15 · correction : pas « спросила меня, если я могу »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "4af392e7cd",
+   "ru": "зайти в салон",
+   "tr": "to drop by the salon",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "3bf4b3ae86",
+   "ru": "совладелица",
+   "tr": "co-owner (woman)",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "0bc988beb3",
+   "ru": "совладелец",
+   "tr": "co-owner",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "8e9e872c36",
+   "ru": "Я вошёл в салон.",
+   "tr": "I walked into the salon.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "be46b19435",
+   "ru": "владельцы",
+   "tr": "owners",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "2a00990a9b",
+   "ru": "ужасный деревянный стол",
+   "tr": "an awful wooden table",
+   "note": "Zoya · 2026-12-15 · correction : pas « деревний стол »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "2144f392b3",
+   "ru": "для уважения",
+   "tr": "out of respect",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "baf86c6731",
+   "ru": "Он просит меня.",
+   "tr": "He asks me.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "29acc7b483",
+   "ru": "микроэкспрессии на лице",
+   "tr": "micro-expressions on the face",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "06d4247b09",
+   "ru": "контролировать",
+   "tr": "to control",
+   "note": "Zoya · 2026-12-15 · correction : pas « контроль »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "5468de77ad",
+   "ru": "загадать число от 1 до 10",
+   "tr": "to think of a number from 1 to 10",
+   "note": "Zoya · 2026-12-15 · correction : pas « между 1 и 10 »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "3c57e49aa5",
+   "ru": "Это читерство.",
+   "tr": "That's cheating.",
+   "note": "Zoya · 2026-12-15 · сленг",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "551aa7185f",
+   "ru": "сказка о голом короле",
+   "tr": "the tale of the emperor's new clothes",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "f1c473d2b4",
+   "ru": "5 человек",
+   "tr": "5 people",
+   "note": "Zoya · 2026-12-15 · correction : pas « 5 людей »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "1050d84dbd",
+   "ru": "эксперт по бою",
+   "tr": "combat expert",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "81e7aaffd9",
+   "ru": "помогать Луку",
+   "tr": "to help Luke",
+   "note": "Zoya · 2026-12-15 · correction : pas « помогает Лука »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "6d4898f95b",
+   "ru": "кровать – кроватей",
+   "tr": "bed – (of) beds",
+   "note": "Zoya · 2026-12-15 · correction : pas « кровоток »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "01555ce573",
+   "ru": "грязный",
+   "tr": "dirty",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "883fe1acf0",
+   "ru": "Актёры плохо играют.",
+   "tr": "The actors play badly.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "44e0c21857",
+   "ru": "Это не гладко.",
+   "tr": "It's not smooth.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "8493ea58c7",
+   "ru": "«Обычные подозреваемые»",
+   "tr": "The Usual Suspects",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "e670de9c2b",
+   "ru": "Фильм был хорошо написан.",
+   "tr": "The film was well written.",
+   "note": "Zoya · 2026-12-15 · correction : pas « хорош писан »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "99054964c5",
+   "ru": "подсказки",
+   "tr": "clues, hints",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "cd6a8657a7",
+   "ru": "убить двух человек",
+   "tr": "to kill two people",
+   "note": "Zoya · 2026-12-15 · correction : pas « двух людей »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "67e7202e5d",
+   "ru": "сюжет",
+   "tr": "plot",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "dc002cf75f",
+   "ru": "Это тонко.",
+   "tr": "It's subtle.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "79325eb0f8",
+   "ru": "Мне не понравилось.",
+   "tr": "I didn't like it.",
+   "note": "Zoya · 2026-12-15 · correction : pas « не нравился »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "5b10b2909a",
+   "ru": "Я не в восторге.",
+   "tr": "I'm not thrilled.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "e750039b4a",
+   "ru": "промо-тур",
+   "tr": "promo tour",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "905197cb2f",
+   "ru": "снимать фильм",
+   "tr": "to shoot a film",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "16532dd104",
+   "ru": "девушка Бонда",
+   "tr": "Bond girl",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "a7541e37c1",
+   "ru": "Я запаниковал.",
+   "tr": "I panicked.",
+   "note": "Zoya · 2026-12-15 · correction : pas « я паниковал »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "2da8f22e56",
+   "ru": "Может быть, вам повезёт.",
+   "tr": "Maybe you'll be lucky.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "5746664e46",
+   "ru": "псарня",
+   "tr": "kennel (for nobles' hunting dogs)",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "a5a27c0245",
+   "ru": "дворянин – дворяне",
+   "tr": "nobleman – nobles",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "6ae3384804",
+   "ru": "для охоты",
+   "tr": "for hunting",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "f226b7cdde",
+   "ru": "найти время",
+   "tr": "to make time",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "f488c4f8e6",
+   "ru": "давить на кого-то",
+   "tr": "to pressure someone",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "3b36b02c59",
+   "ru": "плата за ногти",
+   "tr": "the price for the nails",
+   "note": "Zoya · 2026-12-15 · correction : pas « плата ногти »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "2adcd79b9a",
+   "ru": "Государство платит выплату пенсионерам.",
+   "tr": "The state pays a benefit to pensioners.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "a6351ede8d",
+   "ru": "выплата",
+   "tr": "payment, benefit (from the state)",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "a9d8f4bfe6",
+   "ru": "Он понесёт расплату.",
+   "tr": "He will pay the price (for it).",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "ca9cdfda3b",
+   "ru": "Он расплатится за свои плохие дела.",
+   "tr": "He'll pay for his bad deeds.",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "bcab9a773b",
+   "ru": "отплатить",
+   "tr": "to pay back",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "a1778f54b8",
+   "ru": "ежемесячный платёж",
+   "tr": "monthly payment",
+   "note": "Zoya · 2026-12-15",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "e55caa5cbb",
+   "ru": "из-за платежа",
+   "tr": "because of a payment",
+   "note": "Zoya · 2026-12-15 · correction : pas « из-за платёжа »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "f8f96e4e81",
+   "ru": "Я был 10 лет в тюрьме.",
+   "tr": "I was in prison for 10 years.",
+   "note": "Zoya · 2026-12-15 · correction : pas « мне было 10 лет в тюрьме »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
+   "id": "f6822e9c11",
+   "ru": "в темноте",
+   "tr": "in the dark",
+   "note": "Zoya · 2026-12-15 · correction : pas « в темне »",
+   "tags": [
+    "cours-2026-12-15-zoya"
+   ]
+  },
+  {
    "id": "3b1bc91194",
    "ru": "смотреть на вашу ёлку",
    "tr": "to look at your Christmas tree",
