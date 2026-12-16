@@ -1,6 +1,618 @@
 {
  "cards": [
   {
+   "id": "c1955f65b3",
+   "ru": "сходить к врачу",
+   "tr": "to go see a doctor",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "254ed9a49b",
+   "ru": "больное горло",
+   "tr": "a sore throat",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "dc729fb410",
+   "ru": "воспаление",
+   "tr": "inflammation",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "c5add87bcb",
+   "ru": "выписать антибиотики",
+   "tr": "to prescribe antibiotics",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "beb39f92e8",
+   "ru": "первая доза",
+   "tr": "the first dose",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "a498705960",
+   "ru": "пить антибиотики каждый день в одно и то же время",
+   "tr": "to take antibiotics every day at the same time",
+   "note": "Zoya · 2026-12-16 · correction : pas « есть антибиотик »",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "fae623e997",
+   "ru": "Мне было тяжело дышать.",
+   "tr": "It was hard for me to breathe.",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "6354868c31",
+   "ru": "Если бы не это, я бы не пошла к врачу.",
+   "tr": "If it weren't for that, I wouldn't have gone to the doctor.",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "e90102e398",
+   "ru": "прописать лекарство",
+   "tr": "to prescribe a medicine",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "f2f80fd029",
+   "ru": "нехватка витамина D",
+   "tr": "a vitamin D deficiency",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "9446931631",
+   "ru": "плохой иммунитет",
+   "tr": "weak immunity",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "0ccdeec235",
+   "ru": "Иммунитет ухудшился.",
+   "tr": "My immunity has got worse.",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "8c921203f4",
+   "ru": "не контактировать с другими людьми",
+   "tr": "not to be in contact with other people",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "abe24c0ab2",
+   "ru": "заразный",
+   "tr": "contagious",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "47d2b1efaf",
+   "ru": "заразить",
+   "tr": "to infect (someone)",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "21ee64814a",
+   "ru": "У меня пропал интернет.",
+   "tr": "My internet went down.",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "581ffa9b7f",
+   "ru": "бомбардировщик",
+   "tr": "bomber (aircraft)",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "30a813d0ba",
+   "ru": "военный аэродром",
+   "tr": "military airfield",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "a9e06a956f",
+   "ru": "сверхзвуковые самолёты",
+   "tr": "supersonic planes",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "818e1c5511",
+   "ru": "Что-то чинят.",
+   "tr": "They're repairing something.",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "0b8ba76191",
+   "ru": "Она учится водить.",
+   "tr": "She's learning to drive.",
+   "note": "Zoya · 2026-12-16 · correction : pas « она учит для водителя »",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "2c44c3c8bc",
+   "ru": "ясновидение",
+   "tr": "clairvoyance",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "03e66931ea",
+   "ru": "довольно распространённое слово",
+   "tr": "a fairly common word",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "6871abe98c",
+   "ru": "быть переводчиком",
+   "tr": "to be a translator",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "d57f808342",
+   "ru": "Я начал просить её больше говорить по-русски.",
+   "tr": "I started asking her to speak more Russian.",
+   "note": "Zoya · 2026-12-16 · correction : pas « спросить её »",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "14b98652b2",
+   "ru": "доброжелательно",
+   "tr": "kindly, in a friendly way",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "356d91d7c5",
+   "ru": "графиня",
+   "tr": "countess",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "9028df6b0d",
+   "ru": "барон",
+   "tr": "baron",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "f86b25850b",
+   "ru": "дворянка",
+   "tr": "noblewoman",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "02a16bcd13",
+   "ru": "звать меня",
+   "tr": "to call me (by a name)",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "e22a20a8b7",
+   "ru": "на «вы»",
+   "tr": "using the formal « вы »",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "63c7a08a07",
+   "ru": "социальная яма",
+   "tr": "a social gulf",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "e222ecb5c3",
+   "ru": "Они были врагами.",
+   "tr": "They were enemies.",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "6dc7ce7b89",
+   "ru": "моветон",
+   "tr": "bad form (from French « mauvais ton »)",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "6f80eea9b5",
+   "ru": "дурной тон",
+   "tr": "bad form",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "a7bad91578",
+   "ru": "Если ты напиваешься с отцом девушки…",
+   "tr": "If you get drunk with your girlfriend's father…",
+   "note": "Zoya · 2026-12-16 · correction : pas « становишься пьяным »",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "cf8d32af92",
+   "ru": "Они вдвоём за вами следят.",
+   "tr": "The two of them are watching you.",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "65cc13e13b",
+   "ru": "Мы сталкивались.",
+   "tr": "We kept bumping into each other.",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "90f0d05edc",
+   "ru": "Мы столкнулись один раз.",
+   "tr": "We bumped into each other once.",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "468196443b",
+   "ru": "алтарь со свечами",
+   "tr": "an altar with candles",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "80477c8c1a",
+   "ru": "красные нити",
+   "tr": "red strings",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "a65fefdd2e",
+   "ru": "по её мнению",
+   "tr": "in her opinion",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "46ac2d3e37",
+   "ru": "загадать желание",
+   "tr": "to make a wish",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "c0b52b612a",
+   "ru": "попросить у вселенной",
+   "tr": "to ask the universe",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "c0c9709e32",
+   "ru": "Он меня схватит.",
+   "tr": "He'll grab me.",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "87fdc17884",
+   "ru": "Девушки помнят всё.",
+   "tr": "Girls remember everything.",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "6412c7b5c7",
+   "ru": "Не было никого здесь, кроме нас.",
+   "tr": "There was nobody here but us.",
+   "note": "Zoya · 2026-12-16 · correction : pas « было никто здесь »",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "d0e23709aa",
+   "ru": "Она не осмелилась.",
+   "tr": "She didn't dare.",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "777280430b",
+   "ru": "с другого номера",
+   "tr": "from another number",
+   "note": "Zoya · 2026-12-16 · correction : pas « с другом номером »",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "3d049a1c88",
+   "ru": "Я её заблокировал.",
+   "tr": "I blocked her.",
+   "note": "Zoya · 2026-12-16 · correction : pas « я блокировал её »",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "7ee4103325",
+   "ru": "подойти к кому-то",
+   "tr": "to come up to someone",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "eba59616ce",
+   "ru": "эксперт по манипуляциям",
+   "tr": "manipulation expert",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "2e0eb3b169",
+   "ru": "Они ведут себя как близкие подруги.",
+   "tr": "They act like close friends.",
+   "note": "Zoya · 2026-12-16 · correction : pas « как близкий друг »",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "49f8ff2b0f",
+   "ru": "лицемерная дружба",
+   "tr": "fake friendship (une amitié de façade)",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "1550000545",
+   "ru": "скрывать то, что ты думаешь",
+   "tr": "to hide what you think",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "1e8e29b973",
+   "ru": "коррупция",
+   "tr": "corruption",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "dd59817314",
+   "ru": "низкий уровень жизни",
+   "tr": "a low standard of living",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "d85d5f52c5",
+   "ru": "сделать опрос",
+   "tr": "to conduct a survey",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "2ae811f63a",
+   "ru": "состояние дорог",
+   "tr": "the state of the roads",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "cbc011b750",
+   "ru": "из пункта А в пункт Б",
+   "tr": "from point A to point B",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "b71800735e",
+   "ru": "В России две проблемы: дураки и дороги.",
+   "tr": "Russia has two problems: fools and roads.",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "92042dd8a3",
+   "ru": "провести опрос",
+   "tr": "to carry out a poll",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "9d4103e55d",
+   "ru": "высокие цены на всё",
+   "tr": "high prices on everything",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "a6c765bea4",
+   "ru": "Власть изменяется.",
+   "tr": "The government (those in power) changes.",
+   "note": "Zoya · 2026-12-16 · correction : pas « государство изменилось »",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "2651fdb76d",
+   "ru": "во всех странах",
+   "tr": "in all countries",
+   "note": "Zoya · 2026-12-16 · correction : pas « в каждых странах »",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "f9b8b59538",
+   "ru": "лекарства",
+   "tr": "medicines",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "b8e438b09c",
+   "ru": "решить вопрос",
+   "tr": "to sort out an issue",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
+   "id": "e8d4dbc718",
+   "ru": "огосударствление экономики",
+   "tr": "state takeover of the economy",
+   "note": "Zoya · 2026-12-16",
+   "tags": [
+    "cours-2026-12-16-zoya"
+   ]
+  },
+  {
    "id": "8f94db6582",
    "ru": "Мне не становится лучше.",
    "tr": "I'm not getting any better.",
