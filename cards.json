@@ -1,6 +1,690 @@
 {
  "cards": [
   {
+   "id": "cf770c15c1",
+   "ru": "Дом сгорел?",
+   "tr": "Did the house burn down?",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "7fe4d32792",
+   "ru": "Его затопило.",
+   "tr": "It got flooded.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "981a512b96",
+   "ru": "У вас течёт крыша.",
+   "tr": "Your roof is leaking.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "45ad4cac02",
+   "ru": "Вода капала.",
+   "tr": "Water was dripping.",
+   "note": "Zoya · 2026-12-17 · correction : pas « капали воду »",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "8cb2293c03",
+   "ru": "Я нажал.",
+   "tr": "I pressed it.",
+   "note": "Zoya · 2026-12-17 · correction : pas « я нажимал »",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "e03f136840",
+   "ru": "благодаря моим рефлексам",
+   "tr": "thanks to my reflexes",
+   "note": "Zoya · 2026-12-17 · correction : pas « благодаря моему рефлексам »",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "6c45341cd5",
+   "ru": "Только одна рука мокрая.",
+   "tr": "Only one hand is wet.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "1ee03f99f5",
+   "ru": "Мы ошиблись.",
+   "tr": "We made a mistake (wrong number).",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "fd8f311843",
+   "ru": "Мы перезваниваем.",
+   "tr": "We're calling back.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "7cb809a5c3",
+   "ru": "женская консультация",
+   "tr": "women's health clinic",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "d0ed94f93e",
+   "ru": "беременная",
+   "tr": "pregnant",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "bcda11732f",
+   "ru": "капли для глаз с антибиотиком",
+   "tr": "antibiotic eye drops",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "970046bf7c",
+   "ru": "Стало намного лучше.",
+   "tr": "It's got much better.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "d04837c145",
+   "ru": "красные глаза с отёком",
+   "tr": "red, swollen eyes",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "92077e05e1",
+   "ru": "позвонить в автошколу",
+   "tr": "to call the driving school",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "a638f54c09",
+   "ru": "до 3 часов дня",
+   "tr": "until 3 p.m.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "518b7850c0",
+   "ru": "Занятия отменились.",
+   "tr": "The lessons got cancelled.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "12075cc178",
+   "ru": "В итоге у меня будет полтора.",
+   "tr": "In the end I'll have one and a half.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "1dfc3ad898",
+   "ru": "Он скучает по саду.",
+   "tr": "He misses nursery.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "89f7e3c367",
+   "ru": "Дети играют рядом, но не вместе.",
+   "tr": "Children play side by side, not together.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "3c12a6e16a",
+   "ru": "коллективная игра",
+   "tr": "group play",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "23080aef29",
+   "ru": "догонялки",
+   "tr": "tag (the chasing game)",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "87f24cf001",
+   "ru": "дотронуться",
+   "tr": "to touch",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "d462414087",
+   "ru": "Они дерутся за игрушки.",
+   "tr": "They fight over toys.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "1b45c08365",
+   "ru": "Он меня обманул.",
+   "tr": "He fooled me.",
+   "note": "Zoya · 2026-12-17 · correction : pas « он сделал обман с тобой »",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "399d8ebacd",
+   "ru": "Он звезда.",
+   "tr": "He's a star.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "f1170f1c9d",
+   "ru": "Он очень сильно плакал.",
+   "tr": "He cried very hard.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "6f6efef5eb",
+   "ru": "белорусы",
+   "tr": "Belarusians",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "4ecb3bdeaf",
+   "ru": "Я мог сфокусироваться на экране.",
+   "tr": "I was able to focus on the screen.",
+   "note": "Zoya · 2026-12-17 · correction : pas « стать фокусировать на экран »",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "8132554944",
+   "ru": "в углу",
+   "tr": "in the corner",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "f583c9b010",
+   "ru": "Будет спокойнее.",
+   "tr": "It will be calmer.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "94f0dc2fce",
+   "ru": "Вы скоро уедете.",
+   "tr": "You'll be leaving soon.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "8707bbc0c1",
+   "ru": "испанское гостеприимство",
+   "tr": "Spanish hospitality",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "3422074cf4",
+   "ru": "Дом очень живой.",
+   "tr": "The house is very lively.",
+   "note": "Zoya · 2026-12-17 · correction : pas « живучающий »",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "89de15b640",
+   "ru": "Я от такого очень быстро устаю.",
+   "tr": "That kind of thing tires me out very fast.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "209c919d42",
+   "ru": "Мы любим, когда приезжают родственники, но ещё больше — когда они уезжают.",
+   "tr": "We love it when relatives come, but even more when they leave.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "64edbe4354",
+   "ru": "Хватит ли еды?",
+   "tr": "Will there be enough food?",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "dcd316aba5",
+   "ru": "Он себя ужасно ведёт.",
+   "tr": "He behaves terribly.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "6dd3eb2c81",
+   "ru": "Он спать не ляжет.",
+   "tr": "He won't go to bed.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "2d81dd41b2",
+   "ru": "устроить ранний ужин",
+   "tr": "to host an early dinner",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "1f5ee97d62",
+   "ru": "пригласить в гости",
+   "tr": "to invite over",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "fcb8170632",
+   "ru": "Как они поладят?",
+   "tr": "How will they get along?",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "c7cc1c2a23",
+   "ru": "выпить шампанское",
+   "tr": "to drink champagne",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "e9d19c92be",
+   "ru": "смотреть фейерверки",
+   "tr": "to watch the fireworks",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "5c24609111",
+   "ru": "убрать еду в холодильник",
+   "tr": "to put the food away in the fridge",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "1ac8d9b571",
+   "ru": "смыть косметику",
+   "tr": "to remove one's make-up",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "b2fe28889f",
+   "ru": "испортить Новый год",
+   "tr": "to ruin New Year",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "2c5e1a768b",
+   "ru": "Он засыпает за 20 минут.",
+   "tr": "He falls asleep in 20 minutes.",
+   "note": "Zoya · 2026-12-17 · correction : pas « засыпается »",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "50ecd76ec8",
+   "ru": "Это очень рандомно.",
+   "tr": "It's very random.",
+   "note": "Zoya · 2026-12-17 · сленг",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "092de630f7",
+   "ru": "держать режим",
+   "tr": "to keep a routine",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "ff02a6994e",
+   "ru": "Он их обнимает.",
+   "tr": "He hugs them.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "bcfeea4b09",
+   "ru": "У меня проблемы с голосом.",
+   "tr": "I have problems with my voice.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "e1a786a1ac",
+   "ru": "Он мне закрывает рот.",
+   "tr": "He covers my mouth.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "6f77528822",
+   "ru": "Мама мне пела.",
+   "tr": "Mum used to sing to me.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "f94bd10cd3",
+   "ru": "безлимитный чтец",
+   "tr": "an unlimited reader",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "f166c3b293",
+   "ru": "Она читала для обоих.",
+   "tr": "She read for both of us.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "443f8397cd",
+   "ru": "Если я засну…",
+   "tr": "If I fall asleep…",
+   "note": "Zoya · 2026-12-17 · correction : pas « если я засыпаю »",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "b8adc67cbd",
+   "ru": "пропустить часть книги",
+   "tr": "to miss part of the book",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "09b9ea7247",
+   "ru": "Она перечитывала книги.",
+   "tr": "She reread books.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "55b4965166",
+   "ru": "400 страниц",
+   "tr": "400 pages",
+   "note": "Zoya · 2026-12-17 · correction : pas « 400 стран »",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "19de7a91fc",
+   "ru": "тёплый свет",
+   "tr": "warm light",
+   "note": "Zoya · 2026-12-17 · correction : pas « тёмный свет »",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "b56384441e",
+   "ru": "От картины исходит свет как солнце.",
+   "tr": "The picture gives off light like the sun.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "cf6013536a",
+   "ru": "звук птиц",
+   "tr": "birdsong",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "d2b23da249",
+   "ru": "У меня не было звонка.",
+   "tr": "I didn't have a call.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "1e5569b463",
+   "ru": "Он предположил, сколько это будет стоить.",
+   "tr": "He estimated how much it would cost.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "b4a3b36f4e",
+   "ru": "в три раза дороже",
+   "tr": "three times more expensive",
+   "note": "Zoya · 2026-12-17 · correction : pas « три раза дороже »",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "80649b8752",
+   "ru": "продающие звонки",
+   "tr": "sales calls",
+   "note": "Zoya · 2026-12-17 · correction : pas « продавцы звонок »",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "6676b05129",
+   "ru": "Это будет так же эффективно?",
+   "tr": "Will it be as effective?",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "25688ce3ac",
+   "ru": "другое предложение",
+   "tr": "a different offer",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "c2948a8b32",
+   "ru": "Наша цель — продать более дорогой вариант.",
+   "tr": "Our goal is to sell the more expensive option.",
+   "note": "Zoya · 2026-12-17 · correction : pas « наш цель… дороже вариант »",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "86dc70d79b",
+   "ru": "фильтр покупателей",
+   "tr": "a buyer filter",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "80247fea14",
+   "ru": "потенциальные клиенты",
+   "tr": "potential clients",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "868b3afa99",
+   "ru": "Они слишком скептичные.",
+   "tr": "They're too sceptical.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "3642a7d0a3",
+   "ru": "Мне уже нужно идти.",
+   "tr": "I have to go now.",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "3f72941e2f",
+   "ru": "словарь",
+   "tr": "dictionary",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
+   "id": "2b834d4557",
+   "ru": "Хорошего перелёта!",
+   "tr": "Have a good flight!",
+   "note": "Zoya · 2026-12-17",
+   "tags": [
+    "cours-2026-12-17-zoya"
+   ]
+  },
+  {
    "id": "c1955f65b3",
    "ru": "сходить к врачу",
    "tr": "to go see a doctor",
