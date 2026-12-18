@@ -1,6 +1,663 @@
 {
  "cards": [
   {
+   "id": "c868991fcd",
+   "ru": "Ты какой-то грустный.",
+   "tr": "You look kind of sad.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "6578e8ef46",
+   "ru": "Мне нужно меньше сна.",
+   "tr": "I need less sleep.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "8567bc632c",
+   "ru": "Ты взял энергию в кредит.",
+   "tr": "You've borrowed energy on credit.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "72f41740e6",
+   "ru": "Я не буду пить лекарство.",
+   "tr": "I won't take the medicine.",
+   "note": "Daria · 2026-12-18 · correction : pas « есть лекарство »",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "60f88fa8e4",
+   "ru": "Отдыхать пора.",
+   "tr": "It's time to rest.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "e6a65bb56b",
+   "ru": "Хватит фокусироваться.",
+   "tr": "Enough focusing.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "02304395ba",
+   "ru": "волшебная таблетка",
+   "tr": "magic pill",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "eb7e648f02",
+   "ru": "цена успеха",
+   "tr": "the price of success",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "2e268a2c45",
+   "ru": "Мне нужен отдых от уроков.",
+   "tr": "I need a break from lessons.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "a56b76ccad",
+   "ru": "Если ты уже начал использовать таблетки, значит, пора отдыхать.",
+   "tr": "If you've started using pills, it's time to rest.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "f03ce85a17",
+   "ru": "уважать знания предков",
+   "tr": "to respect the knowledge of one's ancestors",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "b757928f8a",
+   "ru": "убрать забор",
+   "tr": "to remove the fence",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "5c53cfee8e",
+   "ru": "то, что имеет значение",
+   "tr": "what matters",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "9eea11c61a",
+   "ru": "делиться знанием",
+   "tr": "to share knowledge",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "725db02ec1",
+   "ru": "передавать знание поколению",
+   "tr": "to pass knowledge on to a generation",
+   "note": "Daria · 2026-12-18 · correction : pas « делиться знанием »",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "3db719bc3a",
+   "ru": "Она буквально выходит из своего дома.",
+   "tr": "She literally leaves her home.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "6cf669bf8a",
+   "ru": "шлёпки",
+   "tr": "flip-flops",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "ac3d49ebbd",
+   "ru": "между пальцами",
+   "tr": "between the toes",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "77afe7a908",
+   "ru": "Я прошла 10 000 шагов.",
+   "tr": "I walked 10,000 steps.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "18ed917c8c",
+   "ru": "Это была очень плохая идея.",
+   "tr": "It was a really bad idea.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "ed3ca97654",
+   "ru": "Очень больно.",
+   "tr": "It really hurts.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "ac6c00314b",
+   "ru": "заживить рану",
+   "tr": "to heal the wound",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "81ffd7923e",
+   "ru": "пластырь",
+   "tr": "plaster, band-aid",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "9daf66a563",
+   "ru": "с солью",
+   "tr": "with salt",
+   "note": "Daria · 2026-12-18 · correction : pas « с салом »",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "0609c8fde3",
+   "ru": "сало с борщом",
+   "tr": "salo with borscht",
+   "note": "Daria · 2026-12-18 · correction : pas « с борщем »",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "dcf74d2588",
+   "ru": "народный метод",
+   "tr": "folk remedy",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "3645906bcf",
+   "ru": "Я не приключенческая женщина.",
+   "tr": "I'm not an adventurous woman.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "63aeedb4ea",
+   "ru": "Я ненавижу бачату.",
+   "tr": "I hate bachata.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "57d8840443",
+   "ru": "Обожаю сальсу.",
+   "tr": "I adore salsa.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "c75a0444be",
+   "ru": "Комьюнити намного меньше.",
+   "tr": "The community is much smaller.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "c62ec0ac72",
+   "ru": "Это в прошлом.",
+   "tr": "That's in the past.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "fe8b9682aa",
+   "ru": "Мне было плохо.",
+   "tr": "I felt sick.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "162fb89b85",
+   "ru": "Я бы лучше пиво.",
+   "tr": "I'd rather have beer.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "7a1c334abe",
+   "ru": "Не надо много пива пить.",
+   "tr": "You shouldn't drink a lot of beer.",
+   "note": "Daria · 2026-12-18 · correction : pas « много пив »",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "106884dead",
+   "ru": "горький",
+   "tr": "bitter",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "21ba755581",
+   "ru": "пойти на свидание",
+   "tr": "to go on a date",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "bcc4ca4edd",
+   "ru": "швейцарец",
+   "tr": "Swiss man",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "e29db4fae3",
+   "ru": "ходить на свидания с грузинами",
+   "tr": "to go on dates with Georgians",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "5c0aa669ea",
+   "ru": "Маленький мир.",
+   "tr": "It's a small world.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "73beed49db",
+   "ru": "30 с чем-то",
+   "tr": "thirty-something",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "d6329ed6c8",
+   "ru": "Всё остальное неважно.",
+   "tr": "Nothing else matters.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "d1d167aa9d",
+   "ru": "смотреть на закат",
+   "tr": "to watch the sunset",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "02ff1af17a",
+   "ru": "Вода доходит до ног.",
+   "tr": "The water reaches your feet.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "779240d2ce",
+   "ru": "Очень кайфово.",
+   "tr": "Really awesome.",
+   "note": "Daria · 2026-12-18 · сленг",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "2733b7deae",
+   "ru": "шансы",
+   "tr": "odds, chances",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "24c776b477",
+   "ru": "Других историй у меня нет в репертуаре.",
+   "tr": "I don't have other stories in my repertoire.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "7f00a69bff",
+   "ru": "Вы помолвлены.",
+   "tr": "You're engaged.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "b17f1ec8a7",
+   "ru": "Мне надо успевать.",
+   "tr": "I need to make the most of it.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "4bde6a98e5",
+   "ru": "Это вряд ли.",
+   "tr": "That's unlikely.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "8297b678d9",
+   "ru": "гринкарта",
+   "tr": "green card",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "ad43fb339f",
+   "ru": "Она вышла замуж один раз.",
+   "tr": "She was married once.",
+   "note": "Daria · 2026-12-18 · correction : pas « она женилась »",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "f2e9738c96",
+   "ru": "хороший вайб",
+   "tr": "a good vibe",
+   "note": "Daria · 2026-12-18 · сленг",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "e49611774a",
+   "ru": "соревнования",
+   "tr": "competition",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "68a4fbfc46",
+   "ru": "подарки от мужей",
+   "tr": "gifts from husbands",
+   "note": "Daria · 2026-12-18 · correction : pas « подарки из мужев »",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "3d6ce3f1a9",
+   "ru": "Он колеблется.",
+   "tr": "He's on the fence.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "288ee4c14f",
+   "ru": "Ему капец.",
+   "tr": "He's done for.",
+   "note": "Daria · 2026-12-18 · сленг",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "8e0c68578a",
+   "ru": "Ему пиздец.",
+   "tr": "He's screwed.",
+   "note": "Daria · 2026-12-18 · vulgaire",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "49aec06f12",
+   "ru": "Он в жопе.",
+   "tr": "He's in deep shit.",
+   "note": "Daria · 2026-12-18 · vulgaire",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "3aa394f3cf",
+   "ru": "семейная психотерапия",
+   "tr": "marriage counselling",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "fbb15100ec",
+   "ru": "парная терапия",
+   "tr": "couples therapy",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "6b97e4a9a2",
+   "ru": "плохая репутация",
+   "tr": "a bad reputation",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "acf94cd8da",
+   "ru": "Если он начнёт действовать…",
+   "tr": "If he pulls the trigger…",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "536535d17d",
+   "ru": "Они разведутся.",
+   "tr": "They'll get divorced.",
+   "note": "Daria · 2026-12-18 · correction : pas « разведятся »",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "ac658c1728",
+   "ru": "Как жаль.",
+   "tr": "What a pity.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "352a8bc821",
+   "ru": "во время звонка",
+   "tr": "during the call",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "64b14d9178",
+   "ru": "одинокие",
+   "tr": "single people",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "9bebc960af",
+   "ru": "Шансы огромные.",
+   "tr": "The odds are huge.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "226972e50f",
+   "ru": "бесперспективные клиенты",
+   "tr": "clients with no prospects",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "4eb8ee2360",
+   "ru": "прийти к выводу",
+   "tr": "to reach a conclusion",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "6e58a51189",
+   "ru": "мы с другом",
+   "tr": "my friend and I",
+   "note": "Daria · 2026-12-18 · correction : pas « я и друг »",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "dd8d4cc3c8",
+   "ru": "Мы с Люком поехали в Варшаву.",
+   "tr": "Luke and I went to Warsaw.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "4f1d771856",
+   "ru": "У нас с Йоанном урок.",
+   "tr": "Yoann and I have a lesson.",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
+   "id": "e2f1cad5ed",
+   "ru": "начать на полтора часа позже",
+   "tr": "to start an hour and a half later",
+   "note": "Daria · 2026-12-18",
+   "tags": [
+    "cours-2026-12-18-daria"
+   ]
+  },
+  {
    "id": "cf770c15c1",
    "ru": "Дом сгорел?",
    "tr": "Did the house burn down?",
